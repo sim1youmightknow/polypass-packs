@@ -5,12 +5,12 @@ Speech for Polypass, a free language-learning app that works offline. The app do
 
 ## Notice: synthetic voices, not for reuse or training
 
-- **The speech in pack version 2 and later is synthetic**: generated with **Microsoft Azure AI Speech** and **Google Cloud Text-to-Speech**
+- **The speech in pack version 2 and later, and in every pack of the languages added in December 2026, is synthetic**: generated with **Microsoft Azure AI Speech** and **Google Cloud Text-to-Speech**
   (neural voices), and for some lines with [Piper](https://github.com/OHF-Voice/piper1-gpl). No person recorded these texts.
 - The Azure and Google audio is published here **only so the Polypass app can download it**. It is used under Microsoft's and Google's
   terms for their text-to-speech services. **Do not reuse, redistribute or republish it, and do not use it to train, fine-tune or evaluate
   speech or other AI models**, or to build a similar or competing service.
-- Piper lines (Dutch, the Mandarin character guide, and the second speaker in some role-plays) and the version 1 packs (all Piper) keep the
+- Piper lines (Dutch, the Mandarin character guide, and the second speaker in some role-plays) and the version 1 packs of the first 22 languages (all Piper) keep the
   licence of their Piper voice, listed below.
 - The texts have not been checked by native speakers yet.
 - File format: `PPK1`, the length of the index (uint32, big-endian), the index as JSON (`files`: id → start and length, counted from the end of the
@@ -40,6 +40,31 @@ Speech for Polypass, a free language-learning app that works offline. The app do
 - **ar**: Hamed (Azure); Zariyah (Azure) for the other person in role-plays
 - **en**: Charon (Google, Chirp 3 HD); cori (Piper) for the other person in role-plays
 - **fa**: Farid (Azure); Dilara (Azure) for the other person in role-plays
+
+
+## Languages added in December 2026 (every version of their packs)
+
+- **da**: Jeppe (Azure)
+- **ga**: Orla (Azure)
+- **cy**: Nia (Azure)
+- **hr**: Srecko (Azure)
+- **tr**: Emel (Azure)
+- **ja**: Nanami (Azure); Keita (Azure) for the other person in role-plays
+- **ko**: InJoon (Azure); SunHi (Azure) for the other person in role-plays
+- **hi**: Swara (Azure)
+- **th**: Premwadee (Azure)
+- **id**: Gadis (Azure)
+- **he**: Hila (Azure); Avri (Azure) for the other person in role-plays
+- **sw**: Zuri (Azure, Kenya); Rafiki (Azure) for the other person in role-plays
+- **zu**: Thando (Azure)
+- **ta**: Kore (Google, Chirp 3 HD); Pallavi (Azure) for the other person in role-plays
+- **yue**: HiuMaan (Azure); WanLung (Azure) for the other person in role-plays
+- **pa**: Vaani (Azure)
+- **fil**: Blessica (Azure); Neural2-A (Google) for the other person in role-plays
+- **ms**: Yasmin (Azure)
+- **af**: Willem (Azure)
+- **ca**: Standard-B (Google); Joana (Azure) for the other person in role-plays
+- Punjabi audio is Gurmukhi only (Punjab, India); the app keeps Punjabi silent on a Pakistan passport
 
 ## Piper voices (version 1 packs, and the Piper lines above)
 
