@@ -1,0 +1,4409 @@
+{
+ "lang": "zh",
+ "licence": "CC BY-SA 4.0",
+ "attribution": "Adapted from English Wiktionary (Wiktionary contributors, CC BY-SA 4.0, https://en.wiktionary.org) and the Unicode Unihan database (Copyright © 1991-2026 Unicode, Inc., Unicode License v3). Memory aids are AI-written and unverified. Not yet checked by native speakers. This data: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/",
+ "levels": [
+  "a1"
+ ],
+ "chars": {
+  "一": {
+   "reading": "yī",
+   "meaning": "one",
+   "sense": [
+    "one; a, an; alone"
+   ],
+   "kind": "indicative",
+   "parts": [],
+   "line": "one stroke for one",
+   "story": "A single horizontal stroke for the number one.",
+   "certainty": "sure",
+   "aid": "One stroke, one thing: the easiest character there is."
+  },
+  "七": {
+   "reading": "qī",
+   "meaning": "seven",
+   "sense": [
+    "seven"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "two crossing strokes: \"to cut\"",
+   "story": "Two crossing strokes. It was the original character for 切 (\"to cut\") and is used for \"seven\".",
+   "certainty": "sure",
+   "aid": "A cross with a bent tail: seven."
+  },
+  "三": {
+   "reading": "sān",
+   "meaning": "three",
+   "sense": [
+    "three"
+   ],
+   "kind": "indicative",
+   "parts": [],
+   "line": "three strokes for three",
+   "story": "Three parallel strokes for the number three.",
+   "certainty": "sure",
+   "aid": "Three lines stacked up: three."
+  },
+  "上": {
+   "reading": "shàng",
+   "meaning": "upper; first",
+   "sense": [
+    "upper part",
+    "first of several"
+   ],
+   "kind": "indicative",
+   "parts": [],
+   "line": "",
+   "story": "A sign, not a picture: a short line above a long one means \"above\". 下 is its mirror image.",
+   "certainty": "sure",
+   "aid": "The short stroke sits above the long line, pointing up."
+  },
+  "下": {
+   "reading": "xià",
+   "meaning": "lower; later",
+   "sense": [
+    "lower part of",
+    "later; next"
+   ],
+   "kind": "indicative",
+   "parts": [],
+   "line": "",
+   "story": "A sign, not a picture: a short line below a long one means \"below\". 上 is its mirror image.",
+   "certainty": "sure",
+   "aid": "The stroke hangs down below the long line, pointing down."
+  },
+  "不": {
+   "reading": "bù",
+   "meaning": "not, no",
+   "sense": [
+    "no, not; un-"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a picture of a flower's calyx",
+   "story": "It first pictured the calyx, the green cup under a flower. Its meaning \"no, not\" came through 否 (\"no\"), which is built on 不; a new character, 柎, took over \"calyx\".",
+   "certainty": "sure",
+   "aid": "Think of 不 as an empty flower cup turned upside down: nothing there, so \"no\"."
+  },
+  "中": {
+   "reading": "zhōng",
+   "meaning": "middle",
+   "sense": [
+    "middle; center"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "It pictured a flagpole with a drum in the middle, set in the center of a field to gather people. Another reading: a line through the center of a box.",
+   "certainty": "sure",
+   "aid": "A line straight through the middle of a box 口."
+  },
+  "么": {
+   "reading": "me",
+   "meaning": "suffix",
+   "sense": [
+    "A suffix for forming pronouns or adverbs."
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "traditional": "麼",
+   "simplified": "么 keeps only the lower part of 麼, dropping 麻.",
+   "story": "么 is a variant of 幺 (\"tiny\"), a picture of a silk thread. The full form 麼 adds 麻 (má) for the sound.",
+   "certainty": "sure",
+   "aid": "A tiny twist of thread 么 tacked onto the end of a word."
+  },
+  "九": {
+   "reading": "jiǔ",
+   "meaning": "nine",
+   "sense": [
+    "nine"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a picture of a bent arm",
+   "story": "It pictured an arm bent at the elbow; \"elbow\" is now written 肘. It is used for \"nine\".",
+   "certainty": "sure",
+   "aid": "An arm stretching for one more: nine, just before ten."
+  },
+  "书": {
+   "reading": "shū",
+   "meaning": "book",
+   "sense": [
+    "book; codex"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "聿",
+     "meaning": "writing brush",
+     "sense": [
+      "writing brush"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "者",
+     "meaning": "one who",
+     "sense": [
+      "he who"
+     ],
+     "role": "sound",
+     "reading": "zhě"
+    }
+   ],
+   "line": "a writing brush, said like 者 zhě",
+   "traditional": "書",
+   "simplified": "书 is a quick cursive way of writing 書, which shows a brush (聿) over 者.",
+   "story": "The full form 書 joins 聿 \"writing brush\" (the meaning) with 者 zhě (the sound). The simplified 书 comes from cursive handwriting and now looks like a hand holding a brush.",
+   "certainty": "sure",
+   "aid": "Imagine 书 as a hand holding a brush, busy writing a book.",
+   "partsOf": "old"
+  },
+  "买": {
+   "reading": "mǎi",
+   "meaning": "to buy",
+   "sense": [
+    "to buy; to purchase"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "罒",
+     "from": "网",
+     "meaning": "net",
+     "sense": [
+      "net"
+     ]
+    },
+    {
+     "form": "貝",
+     "meaning": "cowrie money",
+     "sense": [
+      "money cowrie"
+     ]
+    }
+   ],
+   "line": "catching money in a net",
+   "traditional": "買",
+   "simplified": "买 is a much shorter way of writing 買.",
+   "story": "Probably a net (网) over a cowrie shell (貝), once used as money. Another explanation reads the top as a sound part.",
+   "certainty": "theory",
+   "aid": "Throw your net (罒) over the shells (貝): money to buy with!",
+   "partsOf": "買"
+  },
+  "二": {
+   "reading": "èr",
+   "meaning": "two",
+   "sense": [
+    "two; twice"
+   ],
+   "kind": "indicative",
+   "parts": [],
+   "line": "two strokes for two",
+   "story": "Two parallel strokes for the number two.",
+   "certainty": "sure",
+   "aid": "Two lines lying down: two."
+  },
+  "五": {
+   "reading": "wǔ",
+   "meaning": "five",
+   "sense": [
+    "five"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "an X between two lines",
+   "story": "First written as an X between two bars; the original meaning is unclear. One explanation is a tally mark.",
+   "certainty": "theory",
+   "aid": "Think of 五 as an X squeezed between two lines: five."
+  },
+  "亮": {
+   "reading": "liàng",
+   "meaning": "bright",
+   "sense": [
+    "bright; brilliant; radiant"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "京",
+     "meaning": "capital city",
+     "sense": [
+      "capital city"
+     ],
+     "role": "sound",
+     "reading": "jīng"
+    }
+   ],
+   "line": "",
+   "story": "人 \"person\" gives the meaning and 京 jīng gives the sound.",
+   "certainty": "sure",
+   "aid": "A person at the bottom under a tall tower: standing in the bright light.",
+   "partsOf": "old"
+  },
+  "人": {
+   "reading": "rén",
+   "meaning": "person, people",
+   "sense": [
+    "man; person; people"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a picture of a standing person",
+   "story": "A side view of a standing person, showing an arm and a leg. Beside other characters it becomes 亻.",
+   "certainty": "sure",
+   "aid": "Two legs striding along: a person."
+  },
+  "什": {
+   "reading": "shén",
+   "meaning": "what (in 什么)",
+   "sense": [
+    "{{alt form of|zh|啥||what}}"
+   ],
+   "kind": "unknown",
+   "parts": [
+    {
+     "form": "亻",
+     "from": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "line": "",
+   "story": "The sources give no origin. It is written 亻 (person) + 十 (ten), and its old meaning was a group of ten men. In 什么 (\"what\") it stands for the sound shén.",
+   "certainty": "theory",
+   "aid": "Ten 十 people 亻 all asking \"what?\" at once."
+  },
+  "今": {
+   "reading": "jīn",
+   "meaning": "now",
+   "sense": [
+    "now; at present"
+   ],
+   "kind": "indicative",
+   "parts": [],
+   "line": "",
+   "story": "One explanation: it is 曰 \"to speak\" turned upside down, a closed mouth meaning \"not speaking\". Another says it shows something held in the mouth.",
+   "certainty": "theory",
+   "aid": "Think of 今 as a roof (人) sheltering this very moment: now."
+  },
+  "他": {
+   "reading": "tā",
+   "meaning": "he, him",
+   "sense": [
+    "he; him"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "亻",
+     "from": "人",
+     "meaning": "man",
+     "sense": [
+      "man"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "也",
+     "meaning": "also",
+     "sense": [
+      "also"
+     ],
+     "role": "sound",
+     "reading": "yě"
+    }
+   ],
+   "line": "another person",
+   "story": "亻 (person) gives the meaning and 也 (yě) the sound. It began as a changed form of 佗 and also means \"other\".",
+   "certainty": "sure",
+   "aid": "That person 亻 over there? Him also 也."
+  },
+  "们": {
+   "reading": "men",
+   "meaning": "plural suffix",
+   "sense": [
+    "Suffix indicating plural"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "亻",
+     "from": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "门",
+     "from": "門",
+     "meaning": "gate, door",
+     "sense": [
+      "gate, door"
+     ],
+     "role": "sound",
+     "reading": "mén"
+    }
+   ],
+   "line": "",
+   "traditional": "們",
+   "simplified": "门 is the short form of 門 (gate).",
+   "story": "亻 (person) gives the meaning and 門 (mén) the sound: a suffix for groups of people.",
+   "certainty": "sure",
+   "aid": "People 亻 crowding through a gate 门: lots of them, so plural."
+  },
+  "会": {
+   "reading": "huì",
+   "meaning": "can",
+   "sense": [
+    "can; to be able to"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "合",
+     "meaning": "to meet",
+     "sense": [
+      "to meet"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "people meeting; also 'can'",
+   "story": "The full form 會 joins 合 \"to meet\" (the meaning) with a sound part that first meant \"ironware\". It means to meet or gather, and also \"can\" for a learned skill.",
+   "certainty": "sure",
+   "aid": "People (人) gathering under clouds (云): a meeting you can join.",
+   "traditional": "會",
+   "simplified": "会 is a much simpler way of writing 會.",
+   "partsOf": "old"
+  },
+  "住": {
+   "reading": "zhù",
+   "meaning": "to live; reside",
+   "sense": [
+    "to live; to dwell; to reside"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "亻",
+     "from": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "主",
+     "meaning": "master",
+     "sense": [
+      "master, chief owner"
+     ],
+     "role": "sound",
+     "reading": "zhǔ"
+    }
+   ],
+   "line": "a person, said like 主 zhǔ",
+   "story": "亻, the side form of 人 \"person\", gives the meaning and 主 zhǔ the sound.",
+   "certainty": "sure",
+   "aid": "A person (亻) who is master (主) of the house lives there."
+  },
+  "作": {
+   "reading": "zuò",
+   "meaning": "to work; make",
+   "sense": [
+    "to work; to exert oneself",
+    "to make; to manufacture"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "亻",
+     "from": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "乍",
+     "meaning": "suddenly",
+     "sense": [
+      "suddenly"
+     ],
+     "role": "sound",
+     "reading": "zhà"
+    }
+   ],
+   "line": "",
+   "story": "亻, the side form of 人 \"person\", gives the meaning and 乍 zhà the sound.",
+   "certainty": "sure",
+   "aid": "A person (亻) suddenly (乍) gets up and goes to work."
+  },
+  "你": {
+   "reading": "nǐ",
+   "meaning": "you",
+   "sense": [
+    "you, second person pronoun"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "亻",
+     "from": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "尔",
+     "meaning": "you",
+     "sense": [
+      "you; that, those"
+     ],
+     "role": "sound",
+     "reading": "ěr"
+    }
+   ],
+   "line": "the person you talk to",
+   "story": "亻 (person) gives the meaning and 尔 (ěr), an old word for \"you\", gives the sound. Another explanation reads both parts for their meaning: \"person\" + \"you\".",
+   "certainty": "theory",
+   "aid": "Think of 亻 a person standing next to 尔: that person is you!"
+  },
+  "做": {
+   "reading": "zuò",
+   "meaning": "to do; make",
+   "sense": [
+    "to do; to perform",
+    "to make; to produce"
+   ],
+   "kind": "unknown",
+   "parts": [],
+   "line": "a later variant of 作 zuò, to make",
+   "story": "It probably began as a popular variant of 作 \"to do, to make\", written with 攵 added; its 乍 later turned into 古.",
+   "certainty": "theory",
+   "aid": "A person (亻) using an old (古) skill, hammering away (攵): doing the work."
+  },
+  "儿": {
+   "reading": "ér",
+   "meaning": "child; son",
+   "sense": [
+    "son, child"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "traditional": "兒",
+   "simplified": "儿 is 兒 without its top part 臼.",
+   "story": "儿 pictures a standing person and is also a side form of 人. As the short form of 兒, which pictured a baby with a soft, still-open skull, it means \"child\".",
+   "certainty": "sure",
+   "aid": "Two little legs 儿 running about: a child."
+  },
+  "八": {
+   "reading": "bā",
+   "meaning": "eight",
+   "sense": [
+    "eight"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "two lines parting",
+   "story": "Two lines bending apart, first meaning \"to divide\". It was borrowed for \"eight\" because the words sounded the same; \"divide\" is now written 分.",
+   "certainty": "sure",
+   "aid": "Two strokes parting ways: eight."
+  },
+  "六": {
+   "reading": "liù",
+   "meaning": "six",
+   "sense": [
+    "six"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "perhaps a picture of a shed",
+   "story": "Probably a picture of a shed, used for \"six\" because the word for shed (廬) sounded similar. It may also be an old counting sign.",
+   "certainty": "theory",
+   "aid": "A little hut: a roof 亠 on two legs 八, six."
+  },
+  "关": {
+   "reading": "guān",
+   "meaning": "close; relation",
+   "sense": [
+    "frontier pass; close; relation"
+   ],
+   "kind": "meaning+sound",
+   "parts": [],
+   "line": "",
+   "traditional": "關",
+   "simplified": "关 is a new short shape; the full form 關 has 門 (door) around it.",
+   "story": "The full form 關 shows a door (門) barred with wooden sticks: 門 gives the meaning and the inner part the sound. From \"door bolt, to close\" came \"checkpoint\" and \"to relate to\".",
+   "certainty": "sure",
+   "aid": "Think of 关 as the bar that closes a gate and joins its two halves."
+  },
+  "兴": {
+   "reading": "xìng",
+   "meaning": "mood; interest",
+   "sense": [
+    "excitement; interest; desire; mood in doing something"
+   ],
+   "kind": "idea compound",
+   "parts": [],
+   "line": "",
+   "traditional": "興",
+   "simplified": "兴 is a much simpler way of writing 興.",
+   "story": "Four hands lifting an object together; the object later became 同. It means to rise or to flourish, and, read xìng, a mood or interest, as in 高兴.",
+   "certainty": "sure",
+   "aid": "Picture hands lifting something up high, and your spirits rise too."
+  },
+  "再": {
+   "reading": "zài",
+   "meaning": "again",
+   "sense": [
+    "again, twice, re-"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "魚",
+     "meaning": "fish",
+     "sense": [
+      "fish"
+     ]
+    },
+    {
+     "form": "二",
+     "meaning": "two",
+     "sense": [
+      "two"
+     ]
+    }
+   ],
+   "line": "",
+   "story": "Unclear. One explanation: catching two fish (魚 + 二) in one go. Another sees a woven basket, made by repeating the same move, hence \"again\".",
+   "certainty": "theory",
+   "aid": "Two fish in one catch? Then cast again!",
+   "partsOf": "old"
+  },
+  "写": {
+   "reading": "xiě",
+   "meaning": "to write",
+   "sense": [
+    "to write (with a pen, brush, etc.); to write down"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "宀",
+     "meaning": "roof",
+     "sense": [
+      "roof"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "舄",
+     "meaning": "shoe",
+     "sense": [
+      "a shoe"
+     ],
+     "role": "sound",
+     "reading": "xì"
+    }
+   ],
+   "line": "under a roof, said like 舄 xì",
+   "traditional": "寫",
+   "simplified": "写 writes 寫 with 冖 on top and the much simpler 与 below.",
+   "story": "宀 \"roof\" gives the meaning and 舄 xì the sound. Its older meanings include \"to place\" and \"to pour out\"; today it means \"to write\".",
+   "certainty": "sure",
+   "aid": "Under a cover (冖) you sit and write a few lines (与).",
+   "partsOf": "寫"
+  },
+  "冷": {
+   "reading": "lěng",
+   "meaning": "cold",
+   "sense": [
+    "cold; cool"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "冫",
+     "from": "仌",
+     "meaning": "ice",
+     "sense": [
+      "ice"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "令",
+     "meaning": "command",
+     "sense": [
+      "command, order"
+     ],
+     "role": "sound",
+     "reading": "lìng"
+    }
+   ],
+   "line": "cold as ice",
+   "story": "冫, the short form of 仌 \"ice\", gives the meaning and 令 lìng gives the sound.",
+   "certainty": "sure",
+   "aid": "An order (令) given on ice (冫): freeze, it's cold!"
+  },
+  "医": {
+   "reading": "yī",
+   "meaning": "doctor; medicine",
+   "sense": [
+    "cure, heal; doctor, medical"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "匸",
+     "meaning": "box",
+     "sense": [
+      "box"
+     ]
+    },
+    {
+     "form": "矢",
+     "meaning": "arrow",
+     "sense": [
+      "arrow"
+     ]
+    }
+   ],
+   "line": "",
+   "traditional": "醫",
+   "simplified": "医, an old character for a quiver, was taken as the short form of 醫.",
+   "story": "医 was first its own character: arrows (矢) kept in a box (匸), a quiver. Today it stands for 醫, written with 酉 (liquor) for the meaning and 殹 (yì) for the sound.",
+   "certainty": "sure",
+   "aid": "A doctor's box 匸 holding a sharp arrow 矢, like a needle."
+  },
+  "十": {
+   "reading": "shí",
+   "meaning": "ten",
+   "sense": [
+    "ten"
+   ],
+   "kind": "indicative",
+   "parts": [],
+   "line": "a cross for ten",
+   "story": "At first a single vertical stroke, later crossed with 一. One view says it was a needle (針) borrowed for \"ten\".",
+   "certainty": "sure",
+   "aid": "A full cross: all ten fingers counted."
+  },
+  "千": {
+   "reading": "qiān",
+   "meaning": "thousand",
+   "sense": [
+    "thousand"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "一",
+     "meaning": "one, a number",
+     "sense": [
+      "one, signifying a number"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ],
+     "role": "sound",
+     "reading": "rén"
+    }
+   ],
+   "line": "",
+   "story": "一 \"one\" marks a number and 人 rén gives the sound; long ago the two words sounded alike.",
+   "certainty": "sure",
+   "aid": "A person (人) with one (一) stroke across: a thousand people.",
+   "partsOf": "old"
+  },
+  "午": {
+   "reading": "wǔ",
+   "meaning": "noon",
+   "sense": [
+    "noon"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of a pestle (now written 杵). It was used for the seventh of the twelve earthly branches, which also names the hours around noon.",
+   "certainty": "sure",
+   "aid": "Picture a pestle standing straight up, like the sun at noon."
+  },
+  "去": {
+   "reading": "qù",
+   "meaning": "to go",
+   "sense": [
+    "to go to; to leave for"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "大",
+     "meaning": "man",
+     "sense": [
+      "man"
+     ]
+    },
+    {
+     "form": "口",
+     "meaning": "mouth",
+     "sense": [
+      "mouth, object"
+     ]
+    }
+   ],
+   "line": "a man leaving an opening",
+   "story": "The top was a man (大), now written 土, and the bottom a mouth or opening (口), now written 厶. One explanation: a man leaving a cave or a town.",
+   "certainty": "theory",
+   "aid": "Imagine someone stepping off the ground (土) and away: go!",
+   "partsOf": "old"
+  },
+  "友": {
+   "reading": "yǒu",
+   "meaning": "friend",
+   "sense": [
+    "friend, companion"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "又",
+     "meaning": "right hand",
+     "sense": [
+      "right hand"
+     ],
+     "role": "sound",
+     "reading": "yòu"
+    },
+    {
+     "form": "又",
+     "meaning": "right hand",
+     "sense": [
+      "right hand"
+     ],
+     "role": "sound",
+     "reading": "yòu"
+    }
+   ],
+   "line": "",
+   "story": "Two hands (又). The sources treat both as sound parts (yòu); an old dictionary reads it as two hands helping each other, hence friendship.",
+   "certainty": "theory",
+   "aid": "Two hands 又 joined: friends help each other."
+  },
+  "叫": {
+   "reading": "jiào",
+   "meaning": "to call; be called",
+   "sense": [
+    "to be called",
+    "to call; to name"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "口",
+     "meaning": "mouth",
+     "sense": [
+      "mouth"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "丩",
+     "meaning": "to join",
+     "sense": [
+      "to join or connect"
+     ],
+     "role": "sound",
+     "reading": "jiū"
+    }
+   ],
+   "line": "a mouth, said like 丩 jiū",
+   "story": "口 \"mouth\" gives the meaning and 丩 jiū the sound. Its first meaning was \"to shout\".",
+   "certainty": "sure",
+   "aid": "A mouth (口) shouting along a vine (丩): someone is calling your name."
+  },
+  "吃": {
+   "reading": "chī",
+   "meaning": "to eat",
+   "sense": [
+    "to eat; to consume"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "口",
+     "meaning": "mouth",
+     "sense": [
+      "mouth"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "乞",
+     "meaning": "beg",
+     "sense": [
+      "beg; request"
+     ],
+     "role": "sound",
+     "reading": "qǐ"
+    }
+   ],
+   "line": "a mouth, said like 乞 qǐ",
+   "story": "口 \"mouth\" gives the meaning and 乞 qǐ the sound; it first meant \"to stutter\". A popular story says 乞 shows less air leaving the mouth, but 乞 is really a variant of 气 \"air\".",
+   "certainty": "sure",
+   "aid": "A mouth (口) begging (乞) for food: eat!"
+  },
+  "听": {
+   "reading": "tīng",
+   "meaning": "to listen",
+   "sense": [
+    "to listen; to hear"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "耳",
+     "meaning": "ear",
+     "sense": [
+      "ear"
+     ]
+    },
+    {
+     "form": "口",
+     "meaning": "mouth",
+     "sense": [
+      "mouth(s)"
+     ]
+    }
+   ],
+   "line": "an ear near speaking mouths",
+   "story": "The oldest form shows an ear (耳) with one or more mouths (口): listening to people speak. 聽 is a later rewrite; the simplified 听 is an unrelated character that first meant \"smiling\".",
+   "certainty": "sure",
+   "aid": "In 听 a mouth (口) is talking, so you listen.",
+   "traditional": "聽",
+   "simplified": "听 is a different old character (口 + 斤, first \"smiling\") now used for 聽.",
+   "partsOf": "old"
+  },
+  "哪": {
+   "reading": "nǎ",
+   "meaning": "which, where",
+   "sense": [
+    "which? where?"
+   ],
+   "kind": "unknown",
+   "parts": [
+    {
+     "form": "口",
+     "meaning": "mouth",
+     "sense": [
+      "mouth"
+     ]
+    },
+    {
+     "form": "那",
+     "meaning": "that",
+     "sense": [
+      "that, that one"
+     ]
+    }
+   ],
+   "line": "",
+   "story": "The sources give no origin. It is written 口 (mouth) next to 那 nà (\"that\"): a spoken \"which one?\".",
+   "certainty": "theory",
+   "aid": "A mouth 口 asking about that 那 thing: which one?"
+  },
+  "商": {
+   "reading": "shāng",
+   "meaning": "trade, business",
+   "sense": [
+    "commerce, business, trade"
+   ],
+   "kind": "unknown",
+   "parts": [],
+   "line": "",
+   "story": "Its formation is unclear: old forms put different shapes on top of 丙. Its meanings include \"to discuss\" and \"to trade\".",
+   "certainty": "theory",
+   "aid": "Think of 商 as a market stall under a roof, busy with trade."
+  },
+  "喜": {
+   "reading": "xǐ",
+   "meaning": "to like",
+   "sense": [
+    "to be fond of; to like"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "壴",
+     "meaning": "drum",
+     "sense": [
+      "drum"
+     ]
+    },
+    {
+     "form": "口",
+     "meaning": "mouth",
+     "sense": [
+      "mouth"
+     ]
+    }
+   ],
+   "line": "",
+   "story": "Made of a drum (壴) and a mouth (口). It means happy and joyful, and also to like.",
+   "certainty": "sure",
+   "aid": "Drum (壴) beating, mouth (口) laughing: pure joy."
+  },
+  "喝": {
+   "reading": "hē",
+   "meaning": "to drink",
+   "sense": [
+    "to drink"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "口",
+     "meaning": "mouth",
+     "sense": [
+      "mouth"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "曷",
+     "meaning": "why, what",
+     "sense": [
+      "why? what?"
+     ],
+     "role": "sound",
+     "reading": "hé"
+    }
+   ],
+   "line": "a mouth, said like 曷 hé",
+   "story": "口 \"mouth\" gives the meaning and 曷 hé gives the sound. It means both \"to drink\" and \"to shout\".",
+   "certainty": "sure",
+   "aid": "The mouth (口) asks: what (曷) shall I drink?"
+  },
+  "四": {
+   "reading": "sì",
+   "meaning": "four",
+   "sense": [
+    "four"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a picture of a nose breathing out",
+   "story": "It first pictured a nose breathing out. It was borrowed for its sound to write \"four\", replacing an older form of four strokes (亖) that was easy to confuse.",
+   "certainty": "sure",
+   "aid": "A box 囗 with two legs inside: four sides, four."
+  },
+  "国": {
+   "reading": "guó",
+   "meaning": "country",
+   "sense": [
+    "country; nation"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "囗",
+     "meaning": "enclosure",
+     "sense": [
+      "enclosure"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "或",
+     "meaning": "or, perhaps",
+     "sense": [
+      "or, either, else; perhaps"
+     ],
+     "role": "sound",
+     "reading": "huò"
+    }
+   ],
+   "line": "",
+   "traditional": "國",
+   "simplified": "国 puts 玉 (jade) inside the border instead of 或.",
+   "story": "囗 (an enclosure, a border) gives the meaning and 或 (huò) the sound. Simplified 国 puts 玉 (jade) inside instead.",
+   "certainty": "sure",
+   "aid": "A treasure 玉 kept safe inside the borders 囗: a country.",
+   "partsOf": "國"
+  },
+  "在": {
+   "reading": "zài",
+   "meaning": "be at, in",
+   "sense": [
+    "to be at; to be in"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "才",
+     "meaning": "talent",
+     "sense": [
+      "talent, ability"
+     ],
+     "role": "sound",
+     "reading": "cái"
+    },
+    {
+     "form": "士",
+     "meaning": "scholar",
+     "sense": [
+      "scholar, gentleman"
+     ],
+     "role": "sound",
+     "reading": "shì"
+    }
+   ],
+   "line": "two parts that both give the sound",
+   "story": "The oldest writers borrowed 才 cái for its sound to write this word. 士 shì was added later as a second sound part and has since turned into 土 \"earth\".",
+   "certainty": "sure",
+   "aid": "Imagine a talent (才) standing on the earth (土): it is at a place.",
+   "partsOf": "old"
+  },
+  "多": {
+   "reading": "duō",
+   "meaning": "many, much",
+   "sense": [
+    "much, many"
+   ],
+   "kind": "idea compound",
+   "parts": [],
+   "line": "two pieces of meat",
+   "story": "It showed two pieces of meat (肉): a lot. Later the meat was written like 夕 (evening), so it now looks like two 夕.",
+   "certainty": "sure",
+   "aid": "Two pieces of meat stacked up: that's plenty!"
+  },
+  "大": {
+   "reading": "dà",
+   "meaning": "big",
+   "sense": [
+    "big; large"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a person standing tall, facing you",
+   "story": "A picture of a person standing and facing forward. It is often said to show outstretched arms, but the oldest forms do not.",
+   "certainty": "sure",
+   "aid": "A person standing with legs apart, making themselves big."
+  },
+  "天": {
+   "reading": "tiān",
+   "meaning": "day",
+   "sense": [
+    "day (24 hours)"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "大",
+     "meaning": "man",
+     "sense": [
+      "man"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "丁",
+     "meaning": "male adult",
+     "sense": [
+      "male adult"
+     ],
+     "role": "sound",
+     "reading": "dīng"
+    }
+   ],
+   "line": "",
+   "story": "The oldest forms show a man standing face-on (大) with his head marked on top. It may combine 大 with 上 \"above\", or with 丁 dīng for the sound. It means sky, and also day.",
+   "certainty": "theory",
+   "aid": "Above the big man (大) stretches one more line: the sky.",
+   "partsOf": "old"
+  },
+  "太": {
+   "reading": "tài",
+   "meaning": "too; very",
+   "sense": [
+    "too; so",
+    "very; quite"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "big (大) with a dot: too big",
+   "story": "A form of 大 \"big\" with a dot (丶) added to tell it apart and mean \"too big\".",
+   "certainty": "sure",
+   "aid": "大 is big; add a dot and it's too big!"
+  },
+  "女": {
+   "reading": "nǚ",
+   "meaning": "woman; daughter",
+   "sense": [
+    "woman; female",
+    "daughter"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of a woman with folded arms, kneeling or standing.",
+   "certainty": "sure",
+   "aid": "Picture a woman 女 kneeling with her arms folded."
+  },
+  "她": {
+   "reading": "tā",
+   "meaning": "she, her",
+   "sense": [
+    "she, her"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "女",
+     "meaning": "woman",
+     "sense": [
+      "female, woman"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "也",
+     "meaning": "also",
+     "sense": [
+      "also"
+     ],
+     "role": "sound",
+     "reading": "yě"
+    }
+   ],
+   "line": "a woman: she",
+   "story": "Made in the 1910s to write \"she\": the 亻 (person) in 他 (\"he\") was swapped for 女 (woman); 也 (yě) gives the sound. Before that the shape was a rare variant of 姐.",
+   "certainty": "sure",
+   "aid": "Swap the person 亻 in 他 for a woman 女 and you get \"she\"."
+  },
+  "好": {
+   "reading": "hǎo",
+   "meaning": "good",
+   "sense": [
+    "good, excellent, fine"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "女",
+     "meaning": "woman",
+     "sense": [
+      "woman"
+     ]
+    },
+    {
+     "form": "子",
+     "meaning": "child",
+     "sense": [
+      "child"
+     ]
+    }
+   ],
+   "line": "a woman with a child",
+   "story": "The usual explanation: a woman (女) with her child (子), which was seen as good. Another idea is that it shows the love between mother and child.",
+   "certainty": "theory",
+   "aid": "Imagine a mother 女 hugging her child 子: all is good."
+  },
+  "妈": {
+   "reading": "mā",
+   "meaning": "mum",
+   "sense": [
+    "mom; mum"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "女",
+     "meaning": "woman",
+     "sense": [
+      "woman"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "马",
+     "from": "馬",
+     "meaning": "horse",
+     "sense": [
+      "horse"
+     ],
+     "role": "sound",
+     "reading": "mǎ"
+    }
+   ],
+   "line": "",
+   "traditional": "媽",
+   "simplified": "马 is the short form of 馬 (horse).",
+   "story": "女 (woman) gives the meaning and 马 (mǎ, horse) the sound.",
+   "certainty": "sure",
+   "aid": "A woman 女 plus a horse 马 that sounds like mā: mum!"
+  },
+  "子": {
+   "reading": "zǐ",
+   "meaning": "child; son",
+   "sense": [
+    "offspring, child",
+    "son"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of a baby with a big head and open arms, its legs wrapped in a blanket.",
+   "certainty": "sure",
+   "aid": "A baby 子 waving its arms, legs snug in a blanket."
+  },
+  "学": {
+   "reading": "xué",
+   "meaning": "study, learn",
+   "sense": [
+    "to learn; to study"
+   ],
+   "kind": "unknown",
+   "parts": [
+    {
+     "form": "子",
+     "meaning": "child",
+     "sense": [
+      "child"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "",
+   "traditional": "學",
+   "simplified": "学 writes the busy top of 學 with three short strokes and a cover.",
+   "story": "Old forms show two hands with counting rods (爻) over a building; later a child (子) was added below. It was used for a ritual building, for learning and for teaching.",
+   "certainty": "theory",
+   "aid": "A child 子 under a schoolroom roof, busy learning."
+  },
+  "客": {
+   "reading": "kè",
+   "meaning": "guest",
+   "sense": [
+    "guest, traveller"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "宀",
+     "meaning": "roof",
+     "sense": [
+      "roof"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "各",
+     "meaning": "each",
+     "sense": [
+      "each, individually"
+     ],
+     "role": "sound",
+     "reading": "gè"
+    }
+   ],
+   "line": "",
+   "story": "宀 (roof) gives the meaning and 各 (gè) the sound: a guest is someone under your roof.",
+   "certainty": "sure",
+   "aid": "Each 各 person who comes under your roof 宀 is a guest."
+  },
+  "家": {
+   "reading": "jiā",
+   "meaning": "home, family",
+   "sense": [
+    "house, home, residence; family"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "宀",
+     "meaning": "roof",
+     "sense": [
+      "roof"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "豕",
+     "meaning": "pig",
+     "sense": [
+      "a pig, boar"
+     ]
+    }
+   ],
+   "line": "a pig under a roof",
+   "story": "宀 (roof) gives the meaning. The part below was first a sign for a male pig (𢑓, xiá) that gave the sound; it later came to be written 豕 (\"pig\"), so \"a pig under a roof\" is a popular folk explanation.",
+   "certainty": "folk",
+   "aid": "A pig 豕 snug under the roof 宀: home."
+  },
+  "对": {
+   "reading": "duì",
+   "meaning": "facing; correct",
+   "sense": [
+    "correct, right; facing, opposed"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "寸",
+     "from": "又",
+     "meaning": "hand",
+     "sense": [
+      "hand"
+     ]
+    }
+   ],
+   "line": "",
+   "traditional": "對",
+   "simplified": "对 replaces the busy left side of 對 with the simple 又.",
+   "story": "Old forms show a hand (又, later written 寸) with a digging tool over earth (土). The first meaning is unclear, perhaps \"to work new land\"; it was later borrowed for \"to reply\". Today it means \"facing\" and \"correct\".",
+   "certainty": "theory",
+   "aid": "Think of 对 as two hands facing each other and agreeing: that's right!"
+  },
+  "小": {
+   "reading": "xiǎo",
+   "meaning": "small",
+   "sense": [
+    "small, tiny, little"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "八",
+     "meaning": "to divide",
+     "sense": [
+      "to divide; to separate"
+     ]
+    },
+    {
+     "form": "丨",
+     "meaning": "small object",
+     "sense": [
+      "small object"
+     ]
+    }
+   ],
+   "line": "a small thing split in two",
+   "story": "The oldest forms show three small dots, perhaps grains of sand. An old dictionary read it as 八 \"to divide\" plus 丨 \"a small object\", but that is not the real origin.",
+   "certainty": "folk",
+   "aid": "A tiny stroke with a little dot on each side: everything here is small.",
+   "partsOf": "old"
+  },
+  "少": {
+   "reading": "shǎo",
+   "meaning": "few, little",
+   "sense": [
+    "few; little in number"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a few dots, perhaps grains of sand",
+   "story": "Probably a few dots, perhaps grains of sand, showing \"a few, a little\". It is linked to 小 (\"small\"), which is drawn with three dots.",
+   "certainty": "theory",
+   "aid": "Small 小 with one extra stroke trailing away: a little less."
+  },
+  "工": {
+   "reading": "gōng",
+   "meaning": "work",
+   "sense": [
+    "labour; work"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of a tool: one explanation says a bladed tool for marking the ground, another a carpenter's square.",
+   "certainty": "theory",
+   "aid": "工 looks like a steel beam: the stuff of hard work."
+  },
+  "师": {
+   "reading": "shī",
+   "meaning": "teacher",
+   "sense": [
+    "teacher, master, specialist"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "帀",
+     "meaning": "go round",
+     "sense": [
+      "to go round, to make a circuit"
+     ]
+    }
+   ],
+   "line": "",
+   "traditional": "師",
+   "simplified": "In 师 the left part of 師 is cut down to two short strokes.",
+   "story": "The full form 師 joins 𠂤 (\"to pile up\") and 帀 (\"to go round\"); how they combine is not certain. It also meant a large army division; today it means \"teacher\".",
+   "certainty": "theory",
+   "aid": "A teacher walks round 帀 the class to check everyone's work."
+  },
+  "年": {
+   "reading": "nián",
+   "meaning": "year",
+   "sense": [
+    "year"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "禾",
+     "meaning": "grain",
+     "sense": [
+      "wheat; grain"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ],
+     "role": "sound",
+     "reading": "rén"
+    }
+   ],
+   "line": "the grain harvest, said like 人 rén",
+   "story": "禾 \"grain\" gives the meaning and 人 rén the sound. It first meant \"harvest\" and later \"year\".",
+   "certainty": "sure",
+   "aid": "One grain harvest (禾) comes once a year.",
+   "partsOf": "old"
+  },
+  "店": {
+   "reading": "diàn",
+   "meaning": "shop",
+   "sense": [
+    "shop, store"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "广",
+     "meaning": "shelter",
+     "sense": [
+      "shelter"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "占",
+     "meaning": "observe",
+     "sense": [
+      "divine; observe"
+     ],
+     "role": "sound",
+     "reading": "zhàn"
+    }
+   ],
+   "line": "",
+   "story": "广 (a building against a cliff) gives the meaning and 占 (zhàn) the sound.",
+   "certainty": "sure",
+   "aid": "Under a shelter 广 a seller keeps watch 占 over the goods: a shop."
+  },
+  "很": {
+   "reading": "hěn",
+   "meaning": "very",
+   "sense": [
+    "very; extremely"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "彳",
+     "meaning": "step",
+     "sense": [
+      "step"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "艮",
+     "meaning": "a trigram",
+     "sense": [
+      "trigram"
+     ],
+     "role": "sound",
+     "reading": "gěn"
+    }
+   ],
+   "line": "steps, said like 艮 gěn",
+   "story": "彳 \"step\" is the meaning part and 艮 gěn the sound part. Today it is mostly used to mean \"very\".",
+   "certainty": "sure",
+   "aid": "Step (彳) by step, stubbornly (艮), you get very good."
+  },
+  "想": {
+   "reading": "xiǎng",
+   "meaning": "to think; want",
+   "sense": [
+    "to think about; to plan",
+    "to want; to wish for"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "相",
+     "meaning": "to look at",
+     "sense": [
+      "to look at"
+     ],
+     "role": "sound",
+     "reading": "xiāng"
+    },
+    {
+     "form": "心",
+     "meaning": "heart, mind",
+     "sense": [
+      "heart, mind"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "looking with the mind",
+   "story": "心 \"heart, mind\" gives the meaning and 相 xiāng (\"to look at\") gives the sound.",
+   "certainty": "sure",
+   "aid": "Picture it (相) in your heart (心): that is thinking and wanting."
+  },
+  "我": {
+   "reading": "wǒ",
+   "meaning": "I, me",
+   "sense": [
+    "I; me; my"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a picture of a three-bladed weapon",
+   "story": "It pictured a trident-like weapon. Very early it was borrowed for its sound to write \"I\". The popular idea of a hand (手) holding a weapon (戈) to protect oneself is a folk explanation.",
+   "certainty": "sure",
+   "aid": "Picture me holding my three-pronged spear: 我 is \"I\"."
+  },
+  "手": {
+   "reading": "shǒu",
+   "meaning": "hand",
+   "sense": [
+    "hand"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of a hand with five fingers: the top stroke is the bent middle finger and the flat strokes are the other fingers.",
+   "certainty": "sure",
+   "aid": "Spot the hand: the wrist runs down the middle and the fingers spread across."
+  },
+  "明": {
+   "reading": "míng",
+   "meaning": "next",
+   "sense": [
+    "next; following"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "日",
+     "meaning": "sun",
+     "sense": [
+      "sun"
+     ]
+    },
+    {
+     "form": "月",
+     "meaning": "moon",
+     "sense": [
+      "moon"
+     ]
+    }
+   ],
+   "line": "",
+   "story": "The sun (日) just rising while the moon (月) has not yet set: daybreak. It also means \"next\", as in 明天 \"tomorrow\". Some old forms used a whorl instead of the sun.",
+   "certainty": "theory",
+   "aid": "Sun (日) and moon (月) together: as bright as it gets."
+  },
+  "星": {
+   "reading": "xīng",
+   "meaning": "star",
+   "sense": [
+    "star"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "日",
+     "from": "晶",
+     "meaning": "twinkling stars",
+     "sense": [
+      "twinkling stars"
+     ],
+     "role": "sound",
+     "reading": "jīng"
+    },
+    {
+     "form": "生",
+     "meaning": "life",
+     "sense": [
+      "life, living"
+     ],
+     "role": "sound",
+     "reading": "shēng"
+    }
+   ],
+   "line": "",
+   "story": "晶, three twinkling stars, first wrote this word. 生 shēng was added for the sound, and 晶 was later cut down to 日.",
+   "certainty": "sure",
+   "aid": "A star is born: a shining light (日) over life (生)."
+  },
+  "昨": {
+   "reading": "zuó",
+   "meaning": "yesterday",
+   "sense": [
+    "yesterday"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "日",
+     "meaning": "sun",
+     "sense": [
+      "sun"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "乍",
+     "meaning": "suddenly",
+     "sense": [
+      "suddenly"
+     ],
+     "role": "sound",
+     "reading": "zhà"
+    }
+   ],
+   "line": "",
+   "story": "日 \"sun, day\" gives the meaning and 乍 zhà gives the sound; 乍 may also add the idea \"at first\".",
+   "certainty": "sure",
+   "aid": "The sun (日) went by suddenly (乍): that was yesterday."
+  },
+  "是": {
+   "reading": "shì",
+   "meaning": "to be; yes",
+   "sense": [
+    "indeed, yes, right; to be"
+   ],
+   "kind": "unknown",
+   "parts": [],
+   "line": "an old shape of unclear origin",
+   "story": "Unclear. It may come from an old oracle-bone form of 智.",
+   "certainty": "theory",
+   "aid": "Think of the sun 日 shining on top: yes, it is so!"
+  },
+  "月": {
+   "reading": "yuè",
+   "meaning": "month",
+   "sense": [
+    "month"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a picture of a crescent moon",
+   "story": "A picture of a crescent moon. It means both \"moon\" and \"month\".",
+   "certainty": "theory",
+   "aid": "See a crescent moon with two streaks of shadow inside."
+  },
+  "有": {
+   "reading": "yǒu",
+   "meaning": "to have",
+   "sense": [
+    "to have; to possess"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "又",
+     "meaning": "right hand",
+     "sense": [
+      "right hand"
+     ],
+     "role": "sound",
+     "reading": "yòu"
+    },
+    {
+     "form": "月",
+     "from": "肉",
+     "meaning": "meat",
+     "sense": [
+      "meat"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "a hand holding meat",
+   "story": "A popular explanation is a hand (又) holding meat (肉), so \"to have\". But the oldest forms show no meat: 又 yòu gives the sound, and the origin is unclear.",
+   "certainty": "folk",
+   "aid": "A hand on top grabbing a piece of meat (月): now you have it.",
+   "partsOf": "old"
+  },
+  "朋": {
+   "reading": "péng",
+   "meaning": "friend",
+   "sense": [
+    "friend, pal"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "It first showed two strings of shells used as money. Over time the shape turned into two 月 (moon).",
+   "certainty": "sure",
+   "aid": "Two moons 月 side by side, like two friends."
+  },
+  "服": {
+   "reading": "fú",
+   "meaning": "clothes",
+   "sense": [
+    "clothes; garment; dress"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "月",
+     "from": "凡",
+     "meaning": "tray",
+     "sense": [
+      "tray"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "",
+   "story": "The right part (𠬝, \"to subdue\") was the first form of this word and gives the sound; 凡 \"tray\" was added later and slowly turned into 月. It first meant \"to serve\".",
+   "certainty": "sure",
+   "aid": "Imagine a servant, kneeling on the right, handing you your clothes."
+  },
+  "期": {
+   "reading": "qī",
+   "meaning": "period",
+   "sense": [
+    "period of time"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "其",
+     "meaning": "that",
+     "sense": [
+      "that"
+     ],
+     "role": "sound",
+     "reading": "qí"
+    },
+    {
+     "form": "月",
+     "from": "日",
+     "meaning": "moon",
+     "sense": [
+      "moon"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "",
+   "story": "其 qí gives the sound. The meaning part was first 日 \"sun\" and was later changed to 月 \"moon\".",
+   "certainty": "sure",
+   "aid": "Count the moons (月) on that (其) calendar: a period of time."
+  },
+  "机": {
+   "reading": "jī",
+   "meaning": "machine",
+   "sense": [
+    "machine; apparatus; device"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "木",
+     "meaning": "wood",
+     "sense": [
+      "tree; wood"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "几",
+     "meaning": "small table",
+     "sense": [
+      "small table"
+     ],
+     "role": "sound",
+     "reading": "jǐ"
+    }
+   ],
+   "line": "",
+   "story": "木 \"wood\" gives the meaning and 几 jǐ the sound. 机 was once its own word (a tree, or a small table); it now also stands for 機 \"machine\", whose sound part is 幾.",
+   "certainty": "sure",
+   "aid": "Think of the first machines: made of wood (木) on a small table (几).",
+   "traditional": "機",
+   "simplified": "机 uses the simpler sound part 几 instead of 幾 in 機."
+  },
+  "来": {
+   "reading": "lái",
+   "meaning": "to come",
+   "sense": [
+    "to come; to arrive"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a picture of wheat, borrowed for come",
+   "traditional": "來",
+   "simplified": "来 writes the two small 人 inside 來 as two dots.",
+   "story": "Probably a picture of wheat: the ear, the leaves, and the stem with roots. Already in the oldest writing it was borrowed for its sound to mean \"to come\".",
+   "certainty": "theory",
+   "aid": "Wheat (来) comes up every year: think, the harvest is coming."
+  },
+  "果": {
+   "reading": "guǒ",
+   "meaning": "fruit",
+   "sense": [
+    "fruit; result"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of fruit on a tree (木).",
+   "certainty": "sure",
+   "aid": "A tree 木 with a big round fruit on top."
+  },
+  "校": {
+   "reading": "xiào",
+   "meaning": "school",
+   "sense": [
+    "school; college"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "木",
+     "meaning": "tree",
+     "sense": [
+      "tree"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "交",
+     "meaning": "intersect",
+     "sense": [
+      "mix; intersect"
+     ],
+     "role": "sound",
+     "reading": "jiāo"
+    }
+   ],
+   "line": "",
+   "story": "木 (tree, wood) gives the meaning and 交 (jiāo) the sound. Other old senses include wooden fetters and railings.",
+   "certainty": "sure",
+   "aid": "Kids meet and mix 交 under the trees 木 at school."
+  },
+  "欢": {
+   "reading": "huān",
+   "meaning": "happy; glad",
+   "sense": [
+    "happy; pleased; glad"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "雚",
+     "meaning": "heron",
+     "sense": [
+      "a heron"
+     ],
+     "role": "sound",
+     "reading": "guàn"
+    },
+    {
+     "form": "欠",
+     "meaning": "yawn",
+     "sense": [
+      "yawn"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "",
+   "story": "欠, a wide-open mouth, gives the meaning and 雚 guàn gives the sound.",
+   "certainty": "sure",
+   "aid": "Again (又) and again you open your mouth (欠) to laugh: joy!",
+   "traditional": "歡",
+   "simplified": "欢 replaces the left part 雚 with the simple 又.",
+   "partsOf": "歡"
+  },
+  "气": {
+   "reading": "qì",
+   "meaning": "air, breath",
+   "sense": [
+    "air",
+    "breath"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "traditional": "氣",
+   "simplified": "The simplified form 气 drops the 米 (rice) of the traditional 氣.",
+   "story": "A picture of clouds drifting across the sky. 氣, written with 米 (rice), first meant a gift of food and later took over the meaning \"air\" from 气; simplified Chinese went back to the plain 气.",
+   "certainty": "sure",
+   "aid": "Picture wisps of steam rising in layers: air and breath."
+  },
+  "水": {
+   "reading": "shuǐ",
+   "meaning": "water",
+   "sense": [
+    "water, liquid"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "a picture of flowing water",
+   "story": "A picture of flowing water. Beside other characters it shrinks to 氵.",
+   "certainty": "sure",
+   "aid": "A central stream with splashes on both sides: water."
+  },
+  "没": {
+   "reading": "méi",
+   "meaning": "not have",
+   "sense": [
+    "not have; there is not"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "氵",
+     "from": "水",
+     "meaning": "water",
+     "sense": [
+      "water"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "",
+   "traditional": "沒",
+   "simplified": "The traditional form 沒 has a different right part; 没 writes it as 殳.",
+   "story": "氵 (water) gives the meaning, as in its old sense \"to sink, to drown\"; the right part (𠬸 in the full form 沒) gave the sound.",
+   "certainty": "sure",
+   "aid": "Swallowed by the water 氵: it's gone, there is none left."
+  },
+  "漂": {
+   "reading": "piào",
+   "meaning": "beautiful (in 漂亮)",
+   "sense": [
+    "漂亮|beautiful"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "氵",
+     "from": "水",
+     "meaning": "water",
+     "sense": [
+      "water"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "票",
+     "meaning": "ticket",
+     "sense": [
+      "ticket"
+     ],
+     "role": "sound",
+     "reading": "piào"
+    }
+   ],
+   "line": "",
+   "story": "氵, the side form of 水 \"water\", gives the meaning and 票 piào the sound. On its own it means to float or drift; in 漂亮 it helps say \"beautiful\".",
+   "certainty": "sure",
+   "aid": "Water (氵) and a ticket (票): a pretty boat trip."
+  },
+  "点": {
+   "reading": "diǎn",
+   "meaning": "o'clock",
+   "sense": [
+    "o'clock"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "黑",
+     "meaning": "black",
+     "sense": [
+      "black"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "占",
+     "meaning": "observe",
+     "sense": [
+      "observe"
+     ],
+     "role": "sound",
+     "reading": "zhàn"
+    }
+   ],
+   "line": "a black dot, said like 占 zhàn",
+   "story": "黑 \"black\" gives the meaning and 占 zhàn the sound: a small black dot. It means \"dot\", and also \"o'clock\".",
+   "certainty": "sure",
+   "aid": "Four dots (灬) under 占: dot the hours on a clock.",
+   "traditional": "點",
+   "simplified": "点 keeps 占 and only the four dots (灬) of 黑 \"black\".",
+   "partsOf": "點"
+  },
+  "热": {
+   "reading": "rè",
+   "meaning": "hot",
+   "sense": [
+    "hot; heated"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "执",
+     "from": "埶",
+     "meaning": "art",
+     "sense": [
+      "art"
+     ],
+     "role": "sound",
+     "reading": "yì"
+    },
+    {
+     "form": "灬",
+     "from": "火",
+     "meaning": "fire",
+     "sense": [
+      "fire"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "fire burning underneath",
+   "story": "火 \"fire\", written 灬 at the bottom, gives the meaning and 埶 yì gives the sound.",
+   "certainty": "sure",
+   "aid": "Hold (执) your hand over the fire (灬): hot!",
+   "traditional": "熱",
+   "simplified": "热 writes the top part 埶 as the simpler 执."
+  },
+  "爸": {
+   "reading": "bà",
+   "meaning": "dad",
+   "sense": [
+    "father; dad"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "父",
+     "meaning": "father",
+     "sense": [
+      "father"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "巴",
+     "meaning": "desire",
+     "sense": [
+      "greatly desire, anxiously hope"
+     ],
+     "role": "sound",
+     "reading": "bā"
+    }
+   ],
+   "line": "",
+   "story": "父 (father) gives the meaning and 巴 (bā) the sound.",
+   "certainty": "sure",
+   "aid": "Father 父 on top, 巴 bā below: say it twice, bàba!"
+  },
+  "狗": {
+   "reading": "gǒu",
+   "meaning": "dog",
+   "sense": [
+    "dog"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "犭",
+     "from": "犬",
+     "meaning": "dog",
+     "sense": [
+      "dog"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "句",
+     "meaning": "sentence",
+     "sense": [
+      "sentence"
+     ],
+     "role": "sound",
+     "reading": "jù"
+    }
+   ],
+   "line": "a dog, said like 句 jù",
+   "story": "犭, the side form of 犬 \"dog\", gives the meaning, and 句 jù gives the sound.",
+   "certainty": "sure",
+   "aid": "Think of a dog (犭) barking a whole sentence (句): gǒu, gǒu!"
+  },
+  "猫": {
+   "reading": "māo",
+   "meaning": "cat",
+   "sense": [
+    "cat"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "犭",
+     "from": "犬",
+     "meaning": "dog",
+     "sense": [
+      "dog"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "苗",
+     "meaning": "sprouts",
+     "sense": [
+      "sprouts"
+     ],
+     "role": "sound",
+     "reading": "miáo"
+    }
+   ],
+   "line": "an animal called miáo",
+   "traditional": "貓",
+   "simplified": "The traditional 貓 has 豸 (an animal sign) where 猫 has 犭.",
+   "story": "犭 (dog, used for animals) gives the meaning and 苗 (miáo) the sound.",
+   "certainty": "sure",
+   "aid": "Its sound part 苗 miáo sounds like a cat's meow."
+  },
+  "现": {
+   "reading": "xiàn",
+   "meaning": "present",
+   "sense": [
+    "present; current"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "王",
+     "from": "玉",
+     "meaning": "jade",
+     "sense": [
+      "jade"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "见",
+     "from": "見",
+     "meaning": "see",
+     "sense": [
+      "see, observe"
+     ],
+     "role": "sound",
+     "reading": "jiàn"
+    }
+   ],
+   "line": "",
+   "traditional": "現",
+   "simplified": "王 is how 玉 (jade) looks on the left, and 见 is the short form of 見.",
+   "story": "玉 \"jade\" gives the meaning and 見 jiàn gives the sound. It first meant \"to appear\"; now it also means \"present\", as in 现在 \"now\".",
+   "certainty": "sure",
+   "aid": "Jade (王) you can see (见) right now, here in the present."
+  },
+  "生": {
+   "reading": "shēng",
+   "meaning": "life; student",
+   "sense": [
+    "life, living, lifetime; birth",
+    "pupil; disciple; student"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "屮",
+     "meaning": "bud",
+     "sense": [
+      "bud"
+     ]
+    },
+    {
+     "form": "一",
+     "meaning": "ground",
+     "sense": [
+      "ground"
+     ]
+    }
+   ],
+   "line": "",
+   "story": "A bud (屮) sprouting from the ground (一): to grow, to live.",
+   "certainty": "sure",
+   "aid": "A sprout pushing up through the ground line: life!",
+   "partsOf": "old"
+  },
+  "电": {
+   "reading": "diàn",
+   "meaning": "electric",
+   "sense": [
+    "electric; electrical"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "雨",
+     "meaning": "rain",
+     "sense": [
+      "rain"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "申",
+     "meaning": "extend",
+     "sense": [
+      "extend"
+     ],
+     "role": "sound",
+     "reading": "shēn"
+    }
+   ],
+   "line": "",
+   "story": "The full form 電 puts 雨 \"rain\" (the meaning) over 申 shēn (the sound). It first meant lightning, and since the late 1800s also electricity.",
+   "certainty": "sure",
+   "aid": "Imagine lightning flashing out of the rain clouds: electric!",
+   "traditional": "電",
+   "simplified": "电 leaves out the rain (雨) on top of 電.",
+   "partsOf": "old"
+  },
+  "百": {
+   "reading": "bǎi",
+   "meaning": "hundred",
+   "sense": [
+    "hundred"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "一",
+     "meaning": "one",
+     "sense": [
+      "one"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "白",
+     "meaning": "white",
+     "sense": [
+      "white"
+     ],
+     "role": "sound",
+     "reading": "bái"
+    }
+   ],
+   "line": "",
+   "story": "一 \"one\" gives the meaning and 白 bái gives the sound.",
+   "certainty": "sure",
+   "aid": "One (一) on top of white (白): a hundred, said bǎi like bái."
+  },
+  "看": {
+   "reading": "kàn",
+   "meaning": "to look; watch",
+   "sense": [
+    "to look; to see; to watch"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "龵",
+     "from": "手",
+     "meaning": "hand",
+     "sense": [
+      "hand"
+     ]
+    },
+    {
+     "form": "目",
+     "meaning": "eye",
+     "sense": [
+      "eye"
+     ]
+    }
+   ],
+   "line": "a hand above the eyes",
+   "story": "A hand (手) held over the eye (目), shading it to gaze far away.",
+   "certainty": "sure",
+   "aid": "Hand (龵) over eye (目): the classic \"let me have a look\" pose."
+  },
+  "睡": {
+   "reading": "shuì",
+   "meaning": "to sleep",
+   "sense": [
+    "to sleep"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "目",
+     "meaning": "eye",
+     "sense": [
+      "eye"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "垂",
+     "meaning": "let down",
+     "sense": [
+      "let down"
+     ],
+     "role": "sound",
+     "reading": "chuí"
+    }
+   ],
+   "line": "",
+   "story": "目 \"eye\" gives the meaning and 垂 chuí gives the sound.",
+   "certainty": "sure",
+   "aid": "Eyes (目) drooping down (垂): time to sleep."
+  },
+  "米": {
+   "reading": "mǐ",
+   "meaning": "rice",
+   "sense": [
+    "hulled or husked uncooked rice"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of rice grains without husks; one view says the line across is a bamboo sieve.",
+   "certainty": "sure",
+   "aid": "Grains of rice scattered around a cross."
+  },
+  "系": {
+   "reading": "xì",
+   "meaning": "link, relation",
+   "sense": [
+    "line, link, connection",
+    "to relate; to bear on"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "丿",
+     "from": "手",
+     "meaning": "hand",
+     "sense": [
+      "hand"
+     ]
+    },
+    {
+     "form": "糸",
+     "meaning": "silk thread",
+     "sense": [
+      "silk thread"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "",
+   "traditional": "係",
+   "simplified": "In 关系 the traditional form is 係; simplified Chinese writes it 系.",
+   "story": "A hand (shortened to the top stroke 丿) above silk threads (糸): tying threads together, hence \"to tie, to link\". 系, 係 and 繫 were once used for each other.",
+   "certainty": "theory",
+   "aid": "A hand 丿 tying silk threads 糸 together: that's a link."
+  },
+  "老": {
+   "reading": "lǎo",
+   "meaning": "old; respected",
+   "sense": [
+    "old, aged",
+    "to respect (the elderly"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "人",
+     "meaning": "man",
+     "sense": [
+      "man"
+     ]
+    },
+    {
+     "form": "毛",
+     "meaning": "hair",
+     "sense": [
+      "hair"
+     ]
+    },
+    {
+     "form": "匕",
+     "meaning": "cane",
+     "sense": [
+      "cane"
+     ]
+    }
+   ],
+   "line": "",
+   "story": "A man (人) with long hair (毛) leaning on a cane (匕): an old man.",
+   "certainty": "sure",
+   "aid": "An old man with long hair 耂 leaning on his walking stick 匕.",
+   "partsOf": "old"
+  },
+  "脑": {
+   "reading": "nǎo",
+   "meaning": "brain",
+   "sense": [
+    "brain"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "巛",
+     "meaning": "hair",
+     "sense": [
+      "hair"
+     ]
+    },
+    {
+     "form": "囟",
+     "meaning": "top of head",
+     "sense": [
+      "top of the head"
+     ]
+    }
+   ],
+   "line": "",
+   "traditional": "腦",
+   "simplified": "脑 uses a simpler right side than 腦, without the hair (巛) on top.",
+   "story": "It was first written 匘: 匕 with 巛 \"hair\" over 囟 \"the top of the head\". Later 匕 was replaced by 肉 \"flesh\", now the ⺼ on the left.",
+   "certainty": "sure",
+   "aid": "Think of 脑 as the flesh (月) under your hair, inside the top of your head.",
+   "partsOf": "old"
+  },
+  "苹": {
+   "reading": "píng",
+   "meaning": "apple (in 苹果)",
+   "sense": [
+    "artemisia; duckweed; apple"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "艹",
+     "from": "艸",
+     "meaning": "grass",
+     "sense": [
+      "grass"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "平",
+     "meaning": "flat, level",
+     "sense": [
+      "flat, level"
+     ],
+     "role": "sound",
+     "reading": "píng"
+    }
+   ],
+   "line": "",
+   "traditional": "蘋",
+   "simplified": "苹 stands in for 蘋 in 苹果; both have 艹 (grass) on top.",
+   "story": "艹 (plant) gives the meaning and 平 (píng) the sound. On its own it named plants such as duckweed; in 苹果 it means \"apple\".",
+   "certainty": "sure",
+   "aid": "Grass 艹 over a flat 平 field with an apple tree nearby."
+  },
+  "茶": {
+   "reading": "chá",
+   "meaning": "tea",
+   "sense": [
+    "tea"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "艹",
+     "from": "艸",
+     "meaning": "plant",
+     "sense": [
+      "grass, plant"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "余",
+     "meaning": "surplus",
+     "sense": [
+      "surplus"
+     ],
+     "role": "sound",
+     "reading": "yú"
+    }
+   ],
+   "line": "a plant: the tea bush",
+   "story": "艹 (plant) gives the meaning and 余 (yú) the sound. It began as a small change to an older character used for tea in classical texts.",
+   "certainty": "sure",
+   "aid": "A person 人 between grass 艹 and a tree 木, sipping tea.",
+   "partsOf": "old"
+  },
+  "菜": {
+   "reading": "cài",
+   "meaning": "vegetable; dish",
+   "sense": [
+    "vegetable; greens",
+    "dish; course"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "艹",
+     "from": "艸",
+     "meaning": "plant",
+     "sense": [
+      "grass; plant"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "采",
+     "meaning": "pick, gather",
+     "sense": [
+      "collect, gather; pick, pluck"
+     ],
+     "role": "sound",
+     "reading": "cǎi"
+    }
+   ],
+   "line": "plants you pick",
+   "story": "艹 (plant) gives the meaning and 采 (cǎi, \"to pick\") the sound.",
+   "certainty": "sure",
+   "aid": "A hand picking plants 艹 off a tree: vegetables."
+  },
+  "衣": {
+   "reading": "yī",
+   "meaning": "clothes",
+   "sense": [
+    "clothes, clothing"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of an upper garment: the outline of clothing around the chest.",
+   "certainty": "sure",
+   "aid": "See a jacket: a collar (亠) on top and the two flaps hanging below."
+  },
+  "见": {
+   "reading": "jiàn",
+   "meaning": "see, meet",
+   "sense": [
+    "see, observe, behold",
+    "to meet; to see"
+   ],
+   "kind": "idea compound",
+   "parts": [
+    {
+     "form": "目",
+     "meaning": "eye",
+     "sense": [
+      "eye"
+     ]
+    },
+    {
+     "form": "卩",
+     "meaning": "kneeling person",
+     "sense": [
+      "kneeling person"
+     ]
+    }
+   ],
+   "line": "",
+   "traditional": "見",
+   "simplified": "见 is a short form of 見 taken from cursive handwriting.",
+   "story": "A kneeling person with a big eye for a head: someone looking.",
+   "certainty": "sure",
+   "aid": "Picture 见 as a big eye on two legs, out to see the world.",
+   "partsOf": "old"
+  },
+  "视": {
+   "reading": "shì",
+   "meaning": "to watch",
+   "sense": [
+    "to watch"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "礻",
+     "from": "示",
+     "meaning": "show",
+     "sense": [
+      "show, manifest"
+     ],
+     "role": "sound",
+     "reading": "shì"
+    },
+    {
+     "form": "见",
+     "from": "見",
+     "meaning": "see",
+     "sense": [
+      "see"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "",
+   "traditional": "視",
+   "simplified": "见 is the short form of 見 (see).",
+   "story": "示 shì gives the sound and 見 \"to see\" gives the meaning. An early form had no 示 and looked almost the same as 見.",
+   "certainty": "sure",
+   "aid": "Something shown (礻) that you see (见) is something you watch."
+  },
+  "觉": {
+   "reading": "jiào",
+   "meaning": "sleep",
+   "sense": [
+    "sleep; nap"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "见",
+     "from": "見",
+     "meaning": "see",
+     "sense": [
+      "see"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "",
+   "traditional": "覺",
+   "simplified": "见 is the short form of 見, and the top is a shortened form too.",
+   "story": "見 \"to see\" gives the meaning; the top, shared with 學 \"to learn\", gives the sound. Read jué it means to become aware or to wake; read jiào, as in 睡觉, it means a sleep.",
+   "certainty": "sure",
+   "aid": "See (见) the dream fade as you wake from your sleep."
+  },
+  "认": {
+   "reading": "rèn",
+   "meaning": "to recognize",
+   "sense": [
+    "to recognize"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "讠",
+     "from": "言",
+     "meaning": "speech",
+     "sense": [
+      "speech"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "人",
+     "meaning": "person",
+     "sense": [
+      "person"
+     ],
+     "role": "sound",
+     "reading": "rén"
+    }
+   ],
+   "line": "",
+   "traditional": "認",
+   "simplified": "讠 is the short form of 言, and 人 rén replaces the sound part 忍 rěn.",
+   "story": "The full form 認 is 言 \"speech\" plus 忍 rěn for the sound. The simplified 认 uses 人 rén as its sound part instead.",
+   "certainty": "sure",
+   "aid": "Speech (讠) from a person (人) you recognize: you know them!"
+  },
+  "识": {
+   "reading": "shí",
+   "meaning": "to know",
+   "sense": [
+    "to know; to realise; to be aware"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "讠",
+     "from": "言",
+     "meaning": "to say",
+     "sense": [
+      "say"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "只",
+     "from": "戠",
+     "meaning": "to gather",
+     "sense": [
+      "to gather"
+     ],
+     "role": "sound",
+     "reading": "zhī"
+    }
+   ],
+   "line": "",
+   "traditional": "識",
+   "simplified": "讠 is the short form of 言, and 只 replaces 戠.",
+   "story": "言 \"to say\" gives the meaning and 戠 zhī gives the sound; the simplified form writes 戠 as 只.",
+   "certainty": "sure",
+   "aid": "Say (讠) just (只) one word and they know who you are."
+  },
+  "说": {
+   "reading": "shuō",
+   "meaning": "to say; speak",
+   "sense": [
+    "to say; to speak"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "讠",
+     "from": "言",
+     "meaning": "speech",
+     "sense": [
+      "speech"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "兑",
+     "from": "兌",
+     "meaning": "exchange",
+     "sense": [
+      "exchange"
+     ],
+     "role": "sound",
+     "reading": "duì"
+    }
+   ],
+   "line": "speech, said like 兑 duì",
+   "traditional": "說",
+   "simplified": "讠 is the short form of 言 (speech).",
+   "story": "言 \"speech\" gives the meaning and 兌 duì gives the sound.",
+   "certainty": "sure",
+   "aid": "Words (讠) exchanged (兑): that is talking."
+  },
+  "请": {
+   "reading": "qǐng",
+   "meaning": "please; invite",
+   "sense": [
+    "ask, request; invite; please"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "讠",
+     "from": "言",
+     "meaning": "say",
+     "sense": [
+      "say"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "青",
+     "meaning": "blue, green",
+     "sense": [
+      "blue, green"
+     ],
+     "role": "sound",
+     "reading": "qīng"
+    }
+   ],
+   "line": "asking with words",
+   "traditional": "請",
+   "simplified": "讠 is the short form of 言 (speech).",
+   "story": "讠 (speech) gives the meaning and 青 (qīng) the sound.",
+   "certainty": "sure",
+   "aid": "Say 讠 \"please\" with a fresh green 青 smile."
+  },
+  "读": {
+   "reading": "dú",
+   "meaning": "to read",
+   "sense": [
+    "to read (silently); to peruse",
+    "to read aloud"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "讠",
+     "from": "言",
+     "meaning": "to say",
+     "sense": [
+      "to say"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "words said out loud",
+   "traditional": "讀",
+   "simplified": "讠 is the short form of 言, and 卖 stands for the old sound part.",
+   "story": "言 \"to say\" gives the meaning. The right side, now written like 卖 \"sell\", was a different sound part read yù (𧶠). It first meant \"to say aloud\" and \"to read\".",
+   "certainty": "sure",
+   "aid": "Say (讠) the words aloud as you read."
+  },
+  "谁": {
+   "reading": "shéi",
+   "meaning": "who",
+   "sense": [
+    "who? whom?"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "讠",
+     "from": "言",
+     "meaning": "speak",
+     "sense": [
+      "speak"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "隹",
+     "meaning": "short-tailed bird",
+     "sense": [
+      "short-tailed bird"
+     ],
+     "role": "sound",
+     "reading": "zhuī"
+    }
+   ],
+   "line": "a spoken question",
+   "traditional": "誰",
+   "simplified": "讠 is the short form of 言 (speech).",
+   "story": "讠 (speech) gives the meaning and 隹 (zhuī, a short-tailed bird) the sound.",
+   "certainty": "sure",
+   "aid": "A bird 隹 speaks 讠 in the night: who, who?"
+  },
+  "谢": {
+   "reading": "xiè",
+   "meaning": "thank",
+   "sense": [
+    "to thank"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "讠",
+     "from": "言",
+     "meaning": "speech",
+     "sense": [
+      "word; speech"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "射",
+     "meaning": "shoot",
+     "sense": [
+      "shoot, eject"
+     ],
+     "role": "sound",
+     "reading": "shè"
+    }
+   ],
+   "line": "",
+   "traditional": "謝",
+   "simplified": "讠 is the short form of 言 (speech).",
+   "story": "讠 (speech) gives the meaning; 射 (shè, \"to shoot\") was chosen for its sound.",
+   "certainty": "sure",
+   "aid": "Thanks are words 讠 you shoot 射 straight at someone."
+  },
+  "起": {
+   "reading": "qǐ",
+   "meaning": "rise, stand up",
+   "sense": [
+    "rise, stand up"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "走",
+     "meaning": "walk",
+     "sense": [
+      "walk, go on foot"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "巳",
+     "meaning": "earthly branch",
+     "sense": [
+      "sixth earthly branch"
+     ],
+     "role": "sound",
+     "reading": "sì"
+    }
+   ],
+   "line": "",
+   "story": "走 (walk) gives the meaning and 巳 (sì) the sound. In mainland print the right part is written like 己.",
+   "certainty": "sure",
+   "aid": "Before you can walk 走 anywhere, you have to get up."
+  },
+  "这": {
+   "reading": "zhè",
+   "meaning": "this",
+   "sense": [
+    "this; these"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "辶",
+     "from": "辵",
+     "meaning": "walk",
+     "sense": [
+      "walk"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "言",
+     "meaning": "speech",
+     "sense": [
+      "words, speech"
+     ],
+     "role": "sound",
+     "reading": "yán"
+    }
+   ],
+   "line": "to meet; borrowed for 'this'",
+   "story": "辶 \"walk\" gives the meaning and 言 the sound. It first meant \"to meet\" and was later borrowed for \"this\", through a mix-up in handwriting with 遮.",
+   "certainty": "sure",
+   "aid": "Walk (辶) up to this text (文): this one!",
+   "traditional": "這",
+   "simplified": "这 writes the sound part 言 as the simpler 文.",
+   "partsOf": "這"
+  },
+  "那": {
+   "reading": "nà",
+   "meaning": "that",
+   "sense": [
+    "that; those"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "冄",
+     "from": "冉",
+     "meaning": "tender",
+     "sense": [
+      "tender"
+     ],
+     "role": "sound",
+     "reading": "rǎn"
+    },
+    {
+     "form": "阝",
+     "from": "邑",
+     "meaning": "city",
+     "sense": [
+      "city"
+     ],
+     "role": "meaning"
+    }
+   ],
+   "line": "a town name, borrowed for 'that'",
+   "story": "邑 \"city\", now 阝 on the right, gives the meaning and 冄 rǎn gives the sound. It was the name of a small state, later borrowed to mean \"that\".",
+   "certainty": "sure",
+   "aid": "That town (阝) over there: that one!",
+   "partsOf": "old"
+  },
+  "钱": {
+   "reading": "qián",
+   "meaning": "money",
+   "sense": [
+    "money; cash"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "钅",
+     "from": "金",
+     "meaning": "metal; money",
+     "sense": [
+      "metal; gold; money"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "戋",
+     "from": "戔",
+     "meaning": "small",
+     "sense": [
+      "small, narrow, tiny, little"
+     ],
+     "role": "sound",
+     "reading": "jiān"
+    }
+   ],
+   "line": "metal money, said like 戋 jiān",
+   "traditional": "錢",
+   "simplified": "钅 is the short form of 金 (metal) and 戋 of 戔.",
+   "story": "金 \"metal; gold; money\" gives the meaning and 戔 jiān gives the sound.",
+   "certainty": "sure",
+   "aid": "Small (戋) bits of metal (钅) jingling in your pocket: money."
+  },
+  "院": {
+   "reading": "yuàn",
+   "meaning": "courtyard; institution",
+   "sense": [
+    "courtyard; yard",
+    "institution; academy"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "阝",
+     "from": "阜",
+     "meaning": "mound",
+     "sense": [
+      "mound"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "完",
+     "meaning": "complete",
+     "sense": [
+      "complete, finish"
+     ],
+     "role": "sound",
+     "reading": "wán"
+    }
+   ],
+   "line": "",
+   "story": "阝 (a mound) gives the meaning and 完 (wán) the sound.",
+   "certainty": "sure",
+   "aid": "A complete 完 wall on a mound 阝 around a courtyard."
+  },
+  "零": {
+   "reading": "líng",
+   "meaning": "zero",
+   "sense": [
+    "zero"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "雨",
+     "meaning": "rain",
+     "sense": [
+      "rain"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "令",
+     "meaning": "command",
+     "sense": [
+      "command, order"
+     ],
+     "role": "sound",
+     "reading": "lìng"
+    }
+   ],
+   "line": "falling raindrops, later zero",
+   "story": "雨 \"rain\" gives the meaning and 令 lìng the sound. It meant drizzle and \"fragment, remainder\", and much later also \"zero\".",
+   "certainty": "sure",
+   "aid": "Rain (雨) drips down on command (令) until nothing is left: zero."
+  },
+  "饭": {
+   "reading": "fàn",
+   "meaning": "meal; cooked rice",
+   "sense": [
+    "cooked rice; food, meal"
+   ],
+   "kind": "meaning+sound",
+   "parts": [
+    {
+     "form": "饣",
+     "from": "食",
+     "meaning": "food",
+     "sense": [
+      "food"
+     ],
+     "role": "meaning"
+    },
+    {
+     "form": "反",
+     "meaning": "reverse",
+     "sense": [
+      "reverse, opposite"
+     ],
+     "role": "sound",
+     "reading": "fǎn"
+    }
+   ],
+   "line": "",
+   "traditional": "飯",
+   "simplified": "饣 is the short form of 食 (food).",
+   "story": "饣 (food) gives the meaning and 反 (fǎn) the sound.",
+   "certainty": "sure",
+   "aid": "Food 饣 you turn over 反 in the pan: a meal."
+  },
+  "高": {
+   "reading": "gāo",
+   "meaning": "high",
+   "sense": [
+    "tall; high"
+   ],
+   "kind": "pictogram",
+   "parts": [],
+   "line": "",
+   "story": "A picture of a tall building.",
+   "certainty": "sure",
+   "aid": "Stack a roof, a window (口) and a doorway: a tall building."
+  }
+ },
+ "words": {
+  "zh-001": {
+   "parts": [
+    {
+     "form": "你",
+     "meaning": "you",
+     "sense": [
+      "you (the person spoken to or written to)"
+     ]
+    },
+    {
+     "form": "好",
+     "meaning": "good",
+     "sense": [
+      "good; well"
+     ]
+    }
+   ],
+   "literal": "you good"
+  },
+  "zh-002": {
+   "parts": [
+    {
+     "form": "谢",
+     "meaning": "thank",
+     "sense": [
+      "to thank; to express gratitude to"
+     ]
+    },
+    {
+     "form": "谢",
+     "meaning": "thank",
+     "sense": [
+      "to thank; to express gratitude to"
+     ]
+    }
+   ],
+   "literal": "thanks, thanks"
+  },
+  "zh-003": {
+   "parts": [
+    {
+     "form": "不",
+     "meaning": "not",
+     "sense": [
+      "not; un-"
+     ]
+    },
+    {
+     "form": "客",
+     "meaning": "guest",
+     "sense": [
+      "guest; visitor"
+     ]
+    },
+    {
+     "form": "气",
+     "meaning": "air",
+     "sense": [
+      "air"
+     ]
+    }
+   ],
+   "literal": "don’t put on guest airs"
+  },
+  "zh-004": {
+   "parts": [
+    {
+     "form": "对",
+     "meaning": "face",
+     "sense": [
+      "to face"
+     ]
+    },
+    {
+     "form": "不",
+     "meaning": "not",
+     "sense": [
+      "not; un-"
+     ]
+    },
+    {
+     "form": "起",
+     "meaning": "rise up",
+     "sense": [
+      "to rise; to go up"
+     ]
+    }
+   ],
+   "literal": "can’t face (you)"
+  },
+  "zh-005": {
+   "parts": [
+    {
+     "form": "没",
+     "meaning": "not have",
+     "sense": [
+      "not have; there is not"
+     ]
+    },
+    {
+     "form": "关",
+     "meaning": "concern",
+     "sense": [
+      "to concern; to implicate; to relate to"
+     ]
+    },
+    {
+     "form": "系",
+     "meaning": "link",
+     "sense": [
+      "to connect; to link",
+      "to relate; to bear on"
+     ]
+    }
+   ],
+   "literal": "no connection"
+  },
+  "zh-006": {
+   "parts": [
+    {
+     "form": "再",
+     "meaning": "again",
+     "sense": [
+      "again; once again"
+     ]
+    },
+    {
+     "form": "见",
+     "meaning": "see",
+     "sense": [
+      "to see"
+     ]
+    }
+   ],
+   "literal": "see again"
+  },
+  "zh-014": {
+   "parts": [
+    {
+     "form": "我",
+     "meaning": "I, me",
+     "sense": [
+      "I; me; my"
+     ]
+    },
+    {
+     "form": "们",
+     "meaning": "plural suffix",
+     "sense": [
+      "Suffix indicating plural for pronouns"
+     ]
+    }
+   ],
+   "literal": "I (and others)"
+  },
+  "zh-015": {
+   "parts": [
+    {
+     "form": "什",
+     "meaning": "what",
+     "sense": [
+      "啥||what"
+     ]
+    },
+    {
+     "form": "么",
+     "meaning": "suffix",
+     "sense": [
+      "A suffix for forming pronouns or adverbs."
+     ]
+    }
+   ],
+   "literal": "what (+ ending)"
+  },
+  "zh-017": {
+   "parts": [
+    {
+     "form": "哪",
+     "meaning": "where",
+     "sense": [
+      "where"
+     ]
+    },
+    {
+     "form": "儿",
+     "meaning": "suffix",
+     "sense": [
+      "Suffix after nouns that does not indicate diminutiveness."
+     ]
+    }
+   ],
+   "literal": "where (+ -r ending)"
+  },
+  "zh-018": {
+   "parts": [
+    {
+     "form": "多",
+     "meaning": "many",
+     "sense": [
+      "many; much"
+     ]
+    },
+    {
+     "form": "少",
+     "meaning": "few",
+     "sense": [
+      "few; little in number"
+     ]
+    }
+   ],
+   "literal": "many or few"
+  },
+  "zh-030": {
+   "parts": [
+    {
+     "form": "朋",
+     "meaning": "friend",
+     "sense": [
+      "friend"
+     ]
+    },
+    {
+     "form": "友",
+     "meaning": "companion",
+     "sense": [
+      "friend; companion"
+     ]
+    }
+   ],
+   "literal": "friend and companion"
+  },
+  "zh-031": {
+   "parts": [
+    {
+     "form": "爸",
+     "meaning": "dad",
+     "sense": [
+      "father; dad"
+     ]
+    },
+    {
+     "form": "爸",
+     "meaning": "dad",
+     "sense": [
+      "father; dad"
+     ]
+    }
+   ],
+   "literal": "dad dad"
+  },
+  "zh-032": {
+   "parts": [
+    {
+     "form": "妈",
+     "meaning": "mom",
+     "sense": [
+      "mom; mum"
+     ]
+    },
+    {
+     "form": "妈",
+     "meaning": "mom",
+     "sense": [
+      "mom; mum"
+     ]
+    }
+   ],
+   "literal": "mom mom"
+  },
+  "zh-033": {
+   "parts": [
+    {
+     "form": "儿",
+     "meaning": "son",
+     "sense": [
+      "one's own child; son"
+     ]
+    },
+    {
+     "form": "子",
+     "meaning": "suffix",
+     "sense": [
+      "Suffix:"
+     ]
+    }
+   ],
+   "literal": "son (+ ending)"
+  },
+  "zh-034": {
+   "parts": [
+    {
+     "form": "女",
+     "meaning": "female",
+     "sense": [
+      "woman; female"
+     ]
+    },
+    {
+     "form": "儿",
+     "meaning": "child",
+     "sense": [
+      "child"
+     ]
+    }
+   ],
+   "literal": "female child"
+  },
+  "zh-035": {
+   "parts": [
+    {
+     "form": "老",
+     "meaning": "respected",
+     "sense": [
+      "to respect (the elderly, one's elders)"
+     ]
+    },
+    {
+     "form": "师",
+     "meaning": "teacher",
+     "sense": [
+      "teacher; instructor"
+     ]
+    }
+   ],
+   "literal": "respected teacher"
+  },
+  "zh-036": {
+   "parts": [
+    {
+     "form": "学",
+     "meaning": "study",
+     "sense": [
+      "to learn; to study"
+     ]
+    },
+    {
+     "form": "生",
+     "meaning": "student",
+     "sense": [
+      "pupil; disciple; student"
+     ]
+    }
+   ],
+   "literal": "one who studies"
+  },
+  "zh-037": {
+   "parts": [
+    {
+     "form": "医",
+     "meaning": "medicine",
+     "sense": [
+      "medicinal; medicine"
+     ]
+    },
+    {
+     "form": "生",
+     "meaning": "scholar",
+     "sense": [
+      "scholar; Confucian scholar"
+     ]
+    }
+   ],
+   "literal": "medicine scholar"
+  },
+  "zh-038": {
+   "parts": [
+    {
+     "form": "中",
+     "meaning": "middle",
+     "sense": [
+      "middle; center"
+     ]
+    },
+    {
+     "form": "国",
+     "meaning": "country",
+     "sense": [
+      "country; nation"
+     ]
+    }
+   ],
+   "literal": "middle country",
+   "note": "The name is first written on a bronze vessel about 3,000 years ago, meaning “the central region”."
+  },
+  "zh-040": {
+   "parts": [
+    {
+     "form": "学",
+     "meaning": "learning",
+     "sense": [
+      "learning; knowledge"
+     ]
+    },
+    {
+     "form": "校",
+     "meaning": "school",
+     "sense": [
+      "school; college; university"
+     ]
+    }
+   ],
+   "literal": "school for learning"
+  },
+  "zh-041": {
+   "parts": [
+    {
+     "form": "饭",
+     "meaning": "meal",
+     "sense": [
+      "meal"
+     ]
+    },
+    {
+     "form": "店",
+     "meaning": "inn, shop",
+     "sense": [
+      "inn",
+      "shop; store"
+     ]
+    }
+   ],
+   "literal": "meal shop"
+  },
+  "zh-042": {
+   "parts": [
+    {
+     "form": "商",
+     "meaning": "trade",
+     "sense": [
+      "to trade; to do business; commerce"
+     ]
+    },
+    {
+     "form": "店",
+     "meaning": "shop",
+     "sense": [
+      "shop; store"
+     ]
+    }
+   ],
+   "literal": "trade shop"
+  },
+  "zh-043": {
+   "parts": [
+    {
+     "form": "医",
+     "meaning": "medicine",
+     "sense": [
+      "medicinal; medicine"
+     ]
+    },
+    {
+     "form": "院",
+     "meaning": "institution",
+     "sense": [
+      "institution; academy"
+     ]
+    }
+   ],
+   "literal": "medicine institution"
+  },
+  "zh-046": {
+   "parts": [
+    {
+     "form": "米",
+     "meaning": "rice",
+     "sense": [
+      "hulled or husked uncooked rice"
+     ]
+    },
+    {
+     "form": "饭",
+     "meaning": "meal",
+     "sense": [
+      "meal"
+     ]
+    }
+   ],
+   "literal": "rice meal"
+  },
+  "zh-047": {
+   "parts": [
+    {
+     "form": "苹",
+     "meaning": "apple",
+     "sense": [
+      "蘋果|apple"
+     ]
+    },
+    {
+     "form": "果",
+     "meaning": "fruit",
+     "sense": [
+      "fruit"
+     ]
+    }
+   ],
+   "literal": "apple fruit",
+   "note": "苹 comes from 頻婆, an old Chinese spelling of a Sanskrit fruit name; the plant sign 艹 was added later."
+  },
+  "zh-052": {
+   "parts": [
+    {
+     "form": "电",
+     "meaning": "electric",
+     "sense": [
+      "electric; electrical"
+     ]
+    },
+    {
+     "form": "脑",
+     "meaning": "brain",
+     "sense": [
+      "brain"
+     ]
+    }
+   ],
+   "literal": "electric brain",
+   "note": "Coined in Taiwan in 1965 by a computer expert, in the book “Computers and You”."
+  },
+  "zh-053": {
+   "parts": [
+    {
+     "form": "电",
+     "meaning": "electric",
+     "sense": [
+      "electric; electrical"
+     ]
+    },
+    {
+     "form": "视",
+     "meaning": "view",
+     "sense": [
+      "to watch; to look; to view"
+     ]
+    }
+   ],
+   "literal": "electric viewing",
+   "note": "Translated part by part from English “television” (or French “télévision”)."
+  },
+  "zh-054": {
+   "parts": [
+    {
+     "form": "手",
+     "meaning": "hand",
+     "sense": [
+      "hand"
+     ]
+    },
+    {
+     "form": "机",
+     "meaning": "machine",
+     "sense": [
+      "machine; apparatus; device"
+     ]
+    }
+   ],
+   "literal": "hand machine"
+  },
+  "zh-056": {
+   "parts": [
+    {
+     "form": "衣",
+     "meaning": "garment",
+     "sense": [
+      "(upper) garment; clothes; clothing"
+     ]
+    },
+    {
+     "form": "服",
+     "meaning": "clothes",
+     "sense": [
+      "clothes; garment; dress"
+     ]
+    }
+   ],
+   "literal": "garments and clothes"
+  },
+  "zh-057": {
+   "parts": [
+    {
+     "form": "今",
+     "meaning": "this, now",
+     "sense": [
+      "this",
+      "now; at present"
+     ]
+    },
+    {
+     "form": "天",
+     "meaning": "day",
+     "sense": [
+      "day (24 hours)"
+     ]
+    }
+   ],
+   "literal": "this day"
+  },
+  "zh-058": {
+   "parts": [
+    {
+     "form": "明",
+     "meaning": "next",
+     "sense": [
+      "next; following"
+     ]
+    },
+    {
+     "form": "天",
+     "meaning": "day",
+     "sense": [
+      "day (24 hours)"
+     ]
+    }
+   ],
+   "literal": "next day"
+  },
+  "zh-059": {
+   "parts": [
+    {
+     "form": "昨",
+     "meaning": "past",
+     "sense": [
+      "in former times; past",
+      "yesterday"
+     ]
+    },
+    {
+     "form": "天",
+     "meaning": "day",
+     "sense": [
+      "day (24 hours)"
+     ]
+    }
+   ],
+   "literal": "past day"
+  },
+  "zh-060": {
+   "parts": [
+    {
+     "form": "现",
+     "meaning": "present",
+     "sense": [
+      "present; current"
+     ]
+    },
+    {
+     "form": "在",
+     "meaning": "exist",
+     "sense": [
+      "to exist; to be present"
+     ]
+    }
+   ],
+   "literal": "now existing",
+   "note": "Originally a Buddhist word, translated from Sanskrit “existing at the present moment”."
+  },
+  "zh-063": {
+   "parts": [
+    {
+     "form": "星",
+     "meaning": "star",
+     "sense": [
+      "star"
+     ]
+    },
+    {
+     "form": "期",
+     "meaning": "period",
+     "sense": [
+      "period of time; stage"
+     ]
+    }
+   ],
+   "literal": "star period"
+  },
+  "zh-065": {
+   "parts": [
+    {
+     "form": "上",
+     "meaning": "first part",
+     "sense": [
+      "first of several (usually two or three) partitions"
+     ]
+    },
+    {
+     "form": "午",
+     "meaning": "noon",
+     "sense": [
+      "noon"
+     ]
+    }
+   ],
+   "literal": "first half, to noon"
+  },
+  "zh-066": {
+   "parts": [
+    {
+     "form": "下",
+     "meaning": "later",
+     "sense": [
+      "later; next"
+     ]
+    },
+    {
+     "form": "午",
+     "meaning": "noon",
+     "sense": [
+      "noon"
+     ]
+    }
+   ],
+   "literal": "later half, after noon"
+  },
+  "zh-079": {
+   "parts": [
+    {
+     "form": "喜",
+     "meaning": "like",
+     "sense": [
+      "to be fond of; to like"
+     ]
+    },
+    {
+     "form": "欢",
+     "meaning": "joy",
+     "sense": [
+      "happy; pleased; glad; joyous"
+     ]
+    }
+   ],
+   "literal": "liking and joy"
+  },
+  "zh-082": {
+   "parts": [
+    {
+     "form": "认",
+     "meaning": "recognize",
+     "sense": [
+      "to recognize; to know"
+     ]
+    },
+    {
+     "form": "识",
+     "meaning": "know",
+     "sense": [
+      "to know; to realise"
+     ]
+    }
+   ],
+   "literal": "recognize-know"
+  },
+  "zh-085": {
+   "parts": [
+    {
+     "form": "工",
+     "meaning": "work",
+     "sense": [
+      "labour; work"
+     ]
+    },
+    {
+     "form": "作",
+     "meaning": "do, make",
+     "sense": [
+      "to do; to perform",
+      "to make; to manufacture"
+     ]
+    }
+   ],
+   "literal": "work and do"
+  },
+  "zh-086": {
+   "parts": [
+    {
+     "form": "睡",
+     "meaning": "sleep",
+     "sense": [
+      "to sleep"
+     ]
+    },
+    {
+     "form": "觉",
+     "meaning": "sleep, nap",
+     "sense": [
+      "sleep; nap"
+     ]
+    }
+   ],
+   "literal": "sleep a sleep"
+  },
+  "zh-094": {
+   "parts": [
+    {
+     "form": "高",
+     "meaning": "high",
+     "sense": [
+      "tall; high"
+     ]
+    },
+    {
+     "form": "兴",
+     "meaning": "mood",
+     "sense": [
+      "excitement; interest; desire; mood in doing something"
+     ]
+    }
+   ],
+   "literal": "high mood"
+  },
+  "zh-095": {
+   "parts": [
+    {
+     "form": "漂",
+     "meaning": "beautiful",
+     "sense": [
+      "漂亮|beautiful"
+     ]
+    },
+    {
+     "form": "亮",
+     "meaning": "bright",
+     "sense": [
+      "bright; brilliant; radiant"
+     ]
+    }
+   ],
+   "literal": "beautiful-bright"
+  },
+  "zh-102": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "一",
+     "meaning": "one",
+     "sense": [
+      "one"
+     ]
+    }
+   ],
+   "literal": "ten-one"
+  },
+  "zh-103": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "二",
+     "meaning": "two",
+     "sense": [
+      "two"
+     ]
+    }
+   ],
+   "literal": "ten-two"
+  },
+  "zh-104": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "三",
+     "meaning": "three",
+     "sense": [
+      "three"
+     ]
+    }
+   ],
+   "literal": "ten-three"
+  },
+  "zh-105": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "四",
+     "meaning": "four",
+     "sense": [
+      "four"
+     ]
+    }
+   ],
+   "literal": "ten-four"
+  },
+  "zh-106": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "五",
+     "meaning": "five",
+     "sense": [
+      "five"
+     ]
+    }
+   ],
+   "literal": "ten-five"
+  },
+  "zh-107": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "六",
+     "meaning": "six",
+     "sense": [
+      "six"
+     ]
+    }
+   ],
+   "literal": "ten-six"
+  },
+  "zh-108": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "七",
+     "meaning": "seven",
+     "sense": [
+      "seven"
+     ]
+    }
+   ],
+   "literal": "ten-seven"
+  },
+  "zh-109": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "八",
+     "meaning": "eight",
+     "sense": [
+      "eight"
+     ]
+    }
+   ],
+   "literal": "ten-eight"
+  },
+  "zh-110": {
+   "parts": [
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    },
+    {
+     "form": "九",
+     "meaning": "nine",
+     "sense": [
+      "nine"
+     ]
+    }
+   ],
+   "literal": "ten-nine"
+  },
+  "zh-111": {
+   "parts": [
+    {
+     "form": "二",
+     "meaning": "two",
+     "sense": [
+      "two"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "literal": "two tens"
+  },
+  "zh-112": {
+   "parts": [
+    {
+     "form": "三",
+     "meaning": "three",
+     "sense": [
+      "three"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "literal": "three tens"
+  },
+  "zh-113": {
+   "parts": [
+    {
+     "form": "四",
+     "meaning": "four",
+     "sense": [
+      "four"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "literal": "four tens"
+  },
+  "zh-114": {
+   "parts": [
+    {
+     "form": "五",
+     "meaning": "five",
+     "sense": [
+      "five"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "literal": "five tens"
+  },
+  "zh-115": {
+   "parts": [
+    {
+     "form": "六",
+     "meaning": "six",
+     "sense": [
+      "six"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "literal": "six tens"
+  },
+  "zh-116": {
+   "parts": [
+    {
+     "form": "七",
+     "meaning": "seven",
+     "sense": [
+      "seven"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "literal": "seven tens"
+  },
+  "zh-117": {
+   "parts": [
+    {
+     "form": "八",
+     "meaning": "eight",
+     "sense": [
+      "eight"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "literal": "eight tens"
+  },
+  "zh-118": {
+   "parts": [
+    {
+     "form": "九",
+     "meaning": "nine",
+     "sense": [
+      "nine"
+     ]
+    },
+    {
+     "form": "十",
+     "meaning": "ten",
+     "sense": [
+      "ten"
+     ]
+    }
+   ],
+   "literal": "nine tens"
+  },
+  "zh-119": {
+   "parts": [
+    {
+     "form": "一",
+     "meaning": "one",
+     "sense": [
+      "one"
+     ]
+    },
+    {
+     "form": "百",
+     "meaning": "hundred",
+     "sense": [
+      "hundred"
+     ]
+    }
+   ],
+   "literal": "one hundred"
+  },
+  "zh-120": {
+   "parts": [
+    {
+     "form": "一",
+     "meaning": "one",
+     "sense": [
+      "one"
+     ]
+    },
+    {
+     "form": "千",
+     "meaning": "thousand",
+     "sense": [
+      "thousand"
+     ]
+    }
+   ],
+   "literal": "one thousand"
+  }
+ }
+}
