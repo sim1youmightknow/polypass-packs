@@ -94,3 +94,8 @@ attribution it asks for: [CC0 1.0](https://creativecommons.org/publicdomain/zero
 - **ar**: `ar_JO-clartts-medium`: CC BY 4.0 (ClArTTS, MBZUAI; Classical Arabic, LibriVox PD audio); base rdh: CC0. Attribution: ClArTTS corpus (MBZUAI), CC BY 4.0
 - **en**: `en_GB-cori-medium`: CC BY 4.0 (Hi-Fi TTS reader 92, Cori Samuel; LibriVox public domain audio). Attribution: Hi-Fi TTS dataset (NVIDIA), CC BY 4.0
 - **fa**: `fa_IR-amir-medium`: CC0 (datacula.com); base rdh: CC0
+
+## Character origins (`origins/`)
+The data behind Polypass's "Origin & breakdown" lines (Chinese A1 so far) is in [`origins/`](origins/), licensed **CC BY-SA 4.0**,
+adapted from English Wiktionary (Wiktionary contributors, CC BY-SA 4.0) and the Unicode Unihan database (Unicode License v3).
+Memory aids are AI-written and unverified. See [`origins/README.md`](origins/README.md).
