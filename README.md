@@ -1,20 +1,51 @@
 # Audio packs for Polypass
 
-Speech recordings for Polypass, a free language-learning app that works offline. The app downloads one file per language from the
+Speech for Polypass, a free language-learning app that works offline. The app downloads one file per language from the
 [`audio` release](../../releases/tag/audio) when a learner asks for it.
 
-- The speech is synthetic: made with [Piper](https://github.com/OHF-Voice/piper1-gpl) from short texts (words, sentences, phrases), not recorded
-  by the people named below, and they do not endorse it
-- The recordings may be used under the licence of the voice they were made with (list below), with the attribution it asks for:
-  [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/),
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- The texts have not been checked by native speakers yet
+## Notice: synthetic voices, not for reuse or training
+
+- **The speech in pack version 2 and later is synthetic**: generated with **Microsoft Azure AI Speech** and **Google Cloud Text-to-Speech**
+  (neural voices), and for some lines with [Piper](https://github.com/OHF-Voice/piper1-gpl). No person recorded these texts.
+- The Azure and Google audio is published here **only so the Polypass app can download it**. It is used under Microsoft's and Google's
+  terms for their text-to-speech services. **Do not reuse, redistribute or republish it, and do not use it to train, fine-tune or evaluate
+  speech or other AI models**, or to build a similar or competing service.
+- Piper lines (Dutch, the Mandarin character guide, and the second speaker in some role-plays) and the version 1 packs (all Piper) keep the
+  licence of their Piper voice, listed below.
+- The texts have not been checked by native speakers yet.
 - File format: `PPK1`, the length of the index (uint32, big-endian), the index as JSON (`files`: id → start and length, counted from the end of the
-  index), then the mp3 files one after the other
+  index), then the mp3 files one after the other.
 
-## Voices
+## Voices from version 2 (December 2026)
 
-From https://huggingface.co/rhasspy/piper-voices:
+- **nb**: Pernille (Azure); talesyntese (Piper) for the other person in role-plays
+- **zh**: Yunxi (Azure); Xiaoxiao (Azure) for the other person in role-plays; chaowen (Piper) for the character guide
+- **es**: Elvira (Azure)
+- **it**: Elsa (Azure); paola (Piper) for the other person in role-plays
+- **ru**: Dmitry (Azure); Svetlana (Azure) for the other person in role-plays
+- **de**: Charon (Google, Chirp 3 HD); thorsten (Piper) for the other person in role-plays
+- **fr**: Henri (Azure); Denise (Azure) for the other person in role-plays
+- **pt**: Duarte (Azure)
+- **nl**: alex (Piper); the Dutch pack stays at version 1
+- **sv**: Sofie (Azure); Mattias (Azure) for the other person in role-plays
+- **fi**: Harri (Azure); Selma (Azure) for the other person in role-plays
+- **is**: Gunnar (Azure)
+- **pl**: Marek (Azure); Agnieszka (Azure) for the other person in role-plays
+- **cs**: Antonin (Azure)
+- **uk**: Polina (Azure); Ostap (Azure) for the other person in role-plays
+- **ro**: Emil (Azure); Alina (Azure) for the other person in role-plays
+- **hu**: Noemi (Azure)
+- **el**: Athina (Azure)
+- **vi**: NamMinh (Azure); HoaiMy (Azure) for the other person in role-plays
+- **ar**: Hamed (Azure); Zariyah (Azure) for the other person in role-plays
+- **en**: Charon (Google, Chirp 3 HD); cori (Piper) for the other person in role-plays
+- **fa**: Farid (Azure); Dilara (Azure) for the other person in role-plays
+
+## Piper voices (version 1 packs, and the Piper lines above)
+
+From https://huggingface.co/rhasspy/piper-voices. These recordings may be used under the licence of the voice they were made with, with the
+attribution it asks for: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/),
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The people in the training data did not record these texts and do not endorse them.
 
 - **nb**: `no_NO-talesyntese-medium`: CC0 (Språkbanken/NB); base rdh: CC0
 - **zh**: `zh_CN-chaowen-medium`: CC0; base hifi_tts_92: CC BY 4.0. Attribution: Hi-Fi TTS dataset (NVIDIA), CC BY 4.0
