@@ -150,10 +150,9 @@
   },
   "予": {
    "reading": "ヨ · シャ · あらかじ(め)",
-   "meaning": "beforehand; myself",
+   "meaning": "beforehand, in advance",
    "sense": [
-    "beforehand",
-    "myself"
+    "beforehand, in advance, pre-"
    ]
   },
   "争": {
@@ -224,10 +223,10 @@
   },
   "仕": {
    "reading": "シ · ジ · つか(える)",
-   "meaning": "serve; official",
+   "meaning": "serve; doing",
    "sense": [
     "serve",
-    "official"
+    "doing"
    ]
   },
   "他": {
@@ -296,9 +295,10 @@
   },
   "伝": {
    "reading": "デン · テン · つた(わる) · つた(える)",
-   "meaning": "transmit; legend",
+   "meaning": "transmit; go along; legend",
    "sense": [
     "transmit",
+    "go along",
     "legend"
    ]
   },
@@ -390,12 +390,12 @@
   },
   "供": {
    "reading": "キョウ · ク · そな(える) · とも",
-   "meaning": "submit, offer; companion",
+   "meaning": "companion; offer (子供 = child)",
    "sense": [
-    "submit",
-    "offer",
-    "companion"
-   ]
+    "companion",
+    "offer"
+   ],
+   "ai": true
   },
   "価": {
    "reading": "カ · ケ · あたい",
@@ -540,9 +540,10 @@
   },
   "優": {
    "reading": "ユウ · ウ · やさ(しい) · すぐ(れる)",
-   "meaning": "tenderness; excel",
+   "meaning": "gentle, kind; excel",
    "sense": [
-    "tenderness",
+    "gentleness",
+    "kind, favorable",
     "excel"
    ]
   },
@@ -648,10 +649,11 @@
   },
   "具": {
    "reading": "グ · そな(える) · つぶさ(に)",
-   "meaning": "tool; utensil",
+   "meaning": "tool; means; possess",
    "sense": [
     "tool",
-    "utensil"
+    "means",
+    "possess"
    ]
   },
   "内": {
@@ -1074,10 +1076,10 @@
   },
   "台": {
    "reading": "ダイ · タイ · うてな · われ",
-   "meaning": "pedestal, stand; machine counter",
+   "meaning": "stand, platform; counter for machines",
    "sense": [
-    "pedestal",
     "a stand",
+    "platform",
     "counter for machines"
    ]
   },
@@ -1143,11 +1145,11 @@
   },
   "呂": {
    "reading": "ロ · リョ · せぼね",
-   "meaning": "spine, backbone",
+   "meaning": "spine; only a sound in お風呂 (bath)",
    "sense": [
-    "spine",
-    "backbone"
-   ]
+    "spine"
+   ],
+   "ai": true
   },
   "周": {
    "reading": "シュウ · まわ(り)",
@@ -1525,9 +1527,10 @@
   },
   "妥": {
    "reading": "ダ",
-   "meaning": "gentle; peace",
+   "meaning": "appropriate; settled; peace",
    "sense": [
-    "gentle",
+    "satisfactory, appropriate",
+    "settled",
     "peace"
    ]
   },
@@ -1688,10 +1691,11 @@
   },
   "宿": {
    "reading": "シュク · やど · やど(る)",
-   "meaning": "inn; lodge",
+   "meaning": "inn, lodging; overnight",
    "sense": [
     "inn",
-    "lodge"
+    "lodging",
+    "overnight"
    ]
   },
   "寂": {
@@ -1743,10 +1747,11 @@
   },
   "将": {
    "reading": "ショウ · ソウ · まさ(に) · はた",
-   "meaning": "leader; general",
+   "meaning": "leader, general; from now on",
    "sense": [
     "leader",
-    "general"
+    "general",
+    "from now on"
    ]
   },
   "導": {
@@ -2049,10 +2054,11 @@
   },
   "当": {
    "reading": "トウ · あ(たる) · あ(たり)",
-   "meaning": "hit; right",
+   "meaning": "right, appropriate; hit",
    "sense": [
-    "hit",
-    "right"
+    "right",
+    "appropriate",
+    "hit"
    ]
   },
   "形": {
@@ -2145,10 +2151,10 @@
   },
   "必": {
    "reading": "ヒツ · かなら(ず)",
-   "meaning": "invariably; certain",
+   "meaning": "must; certainly",
    "sense": [
-    "invariably",
-    "certain"
+    "must",
+    "surely, most certainly"
    ]
   },
   "忘": {
@@ -2206,9 +2212,10 @@
   },
   "性": {
    "reading": "セイ · ショウ · さが",
-   "meaning": "nature; sex, gender",
+   "meaning": "nature; -ness; gender",
    "sense": [
     "one's nature",
+    "-ity, -ness, the nature or quality of something",
     "sex, gender"
    ]
   },
@@ -2253,10 +2260,10 @@
   },
   "情": {
    "reading": "ジョウ · セイ · なさ(け)",
-   "meaning": "feelings; emotion",
+   "meaning": "feelings; circumstances",
    "sense": [
     "feelings",
-    "emotion"
+    "circumstances"
    ]
   },
   "惑": {
@@ -2301,8 +2308,9 @@
   },
   "慢": {
    "reading": "マン",
-   "meaning": "slow",
+   "meaning": "arrogant; slow",
    "sense": [
+    "arrogant",
     "slow"
    ]
   },
@@ -2418,10 +2426,11 @@
   },
   "承": {
    "reading": "ショウ · ジョウ · うけたまわ(る) · う(ける)",
-   "meaning": "receive; acquiesce",
+   "meaning": "receive; hear; consent",
    "sense": [
     "receive",
-    "acquiesce"
+    "hear",
+    "consent"
    ]
   },
   "技": {
@@ -2660,9 +2669,11 @@
   },
   "故": {
    "reading": "コ · ゆえ · ふる(い)",
-   "meaning": "reason; the late",
+   "meaning": "reason, cause; accident; the late",
    "sense": [
     "reason",
+    "cause",
+    "accident",
     "the late"
    ]
   },
@@ -2715,10 +2726,11 @@
   },
   "断": {
    "reading": "ダン · た(つ) · ことわ(る)",
-   "meaning": "severance; decline",
+   "meaning": "cut off; decide; refuse",
    "sense": [
-    "severance",
-    "decline"
+    "cut off",
+    "decision",
+    "refuse"
    ]
   },
   "新": {
@@ -2730,9 +2742,9 @@
   },
   "方": {
    "reading": "ホウ · かた · -かた",
-   "meaning": "direction; person",
+   "meaning": "direction, way, side; person",
    "sense": [
-    "direction",
+    "direction, way, side",
     "person"
    ]
   },
@@ -2779,10 +2791,10 @@
   },
   "明": {
    "reading": "メイ · ミョウ · あ(かり) · あか(るい)",
-   "meaning": "bright, light",
+   "meaning": "bright; next",
    "sense": [
     "bright",
-    "light"
+    "passing to the next in time"
    ]
   },
   "昔": {
@@ -2952,10 +2964,10 @@
   },
   "服": {
    "reading": "フク",
-   "meaning": "clothing; obey",
+   "meaning": "clothes, clothing",
    "sense": [
-    "clothing",
-    "obey"
+    "clothes",
+    "clothing"
    ]
   },
   "朝": {
@@ -3074,10 +3086,9 @@
   },
   "校": {
    "reading": "コウ · キョウ",
-   "meaning": "school; proof",
+   "meaning": "school",
    "sense": [
-    "school",
-    "proof"
+    "school"
    ]
   },
   "根": {
@@ -3089,10 +3100,10 @@
   },
   "格": {
    "reading": "カク · コウ",
-   "meaning": "status; case",
+   "meaning": "status, rank; standard",
    "sense": [
-    "status",
-    "case (law, grammar)"
+    "status, rank",
+    "standard"
    ]
   },
   "桃": {
@@ -3135,11 +3146,10 @@
   },
   "楽": {
    "reading": "ガク · ラク · たの(しい) · たの(しむ)",
-   "meaning": "music; comfort, ease",
+   "meaning": "comfort, enjoyment; music",
    "sense": [
-    "music",
-    "comfort",
-    "ease"
+    "comfort, enjoyment",
+    "music"
    ]
   },
   "概": {
@@ -3564,10 +3574,10 @@
   },
   "濁": {
    "reading": "ダク · ジョク · にご(る) · にご(す)",
-   "meaning": "voiced; muddy",
+   "meaning": "muddy; voiced",
    "sense": [
-    "voiced",
-    "muddy"
+    "muddy",
+    "voiced"
    ]
   },
   "災": {
@@ -3777,10 +3787,10 @@
   },
   "申": {
    "reading": "シン · もう(す) · もう(し-)",
-   "meaning": "to speak; monkey sign",
+   "meaning": "to speak, state",
    "sense": [
     "to speak",
-    "sign of the monkey"
+    "to state"
    ]
   },
   "町": {
@@ -3793,9 +3803,10 @@
   },
   "画": {
    "reading": "ガ · カク · えが(く) · かく(する)",
-   "meaning": "picture; brush-stroke",
+   "meaning": "picture; plan; brush-stroke",
    "sense": [
     "picture",
+    "plan, strategy",
     "brush-stroke"
    ]
   },
@@ -3809,18 +3820,19 @@
   },
   "留": {
    "reading": "リュウ · ル · と(める) · と(まる)",
-   "meaning": "detain; stop",
+   "meaning": "stay; stop, detain",
    "sense": [
-    "detain",
-    "stop"
+    "to stay",
+    "stop",
+    "detain"
    ]
   },
   "略": {
    "reading": "リャク · ほぼ · はぶ(く)",
-   "meaning": "abbreviation; outline",
+   "meaning": "plan, strategy; abbreviation",
    "sense": [
-    "abbreviation",
-    "outline"
+    "plan, strategy",
+    "abbreviation"
    ]
   },
   "番": {
@@ -4258,10 +4270,11 @@
   },
   "経": {
    "reading": "ケイ · キョウ · へ(る) · た(つ)",
-   "meaning": "sutra; pass",
+   "meaning": "pass through; manage; sutra",
    "sense": [
-    "sutra",
-    "pass thru"
+    "to elapse, to pass through",
+    "to manage",
+    "sutra"
    ]
   },
   "結": {
@@ -4329,9 +4342,9 @@
   },
   "緒": {
    "reading": "ショ · チョ · お · いとぐち",
-   "meaning": "thong, cord; beginning",
+   "meaning": "thread, cord; beginning",
    "sense": [
-    "thong",
+    "thread",
     "cord",
     "beginning"
    ]
@@ -4463,10 +4476,10 @@
   },
   "能": {
    "reading": "ノウ",
-   "meaning": "ability; Noh",
+   "meaning": "ability; can",
    "sense": [
     "ability",
-    "Noh, a form of classical Japanese musical drama"
+    "can, permitted to"
    ]
   },
   "腐": {
@@ -4541,10 +4554,9 @@
   },
   "若": {
    "reading": "ジャク · ニャク · わか(い) · わか-",
-   "meaning": "young; if",
+   "meaning": "young",
    "sense": [
-    "young",
-    "if"
+    "young"
    ]
   },
   "苦": {
@@ -4557,10 +4569,11 @@
   },
   "英": {
    "reading": "エイ · はなぶさ",
-   "meaning": "England; hero",
+   "meaning": "England, English; outstanding",
    "sense": [
-    "england",
-    "hero"
+    "England",
+    "English",
+    "outstanding"
    ]
   },
   "茶": {
@@ -4766,10 +4779,11 @@
   },
   "親": {
    "reading": "シン · おや · おや-",
-   "meaning": "parent; relative",
+   "meaning": "parent; relative; intimate",
    "sense": [
     "parent",
-    "relative"
+    "relative",
+    "intimate"
    ]
   },
   "観": {
@@ -4806,18 +4820,18 @@
   },
   "討": {
    "reading": "トウ · う(つ)",
-   "meaning": "chastise; attack",
+   "meaning": "examine, discuss; attack",
    "sense": [
-    "chastise",
+    "to examine, to discuss",
     "attack"
    ]
   },
   "記": {
    "reading": "キ · しる(す)",
-   "meaning": "account, narrative",
+   "meaning": "record; account",
    "sense": [
-    "account",
-    "narrative"
+    "record",
+    "account"
    ]
   },
   "訪": {
@@ -5137,10 +5151,10 @@
   },
   "越": {
    "reading": "エツ · オツ · こ(す) · -こ(す)",
-   "meaning": "cross over; surpass",
+   "meaning": "cross over; move to",
    "sense": [
     "cross over",
-    "surpass"
+    "move to"
    ]
   },
   "趣": {
@@ -5332,9 +5346,10 @@
   },
   "運": {
    "reading": "ウン · はこ(ぶ)",
-   "meaning": "carry; luck",
+   "meaning": "carry, move; luck",
    "sense": [
     "carry",
+    "move",
     "luck"
    ]
   },
@@ -5441,9 +5456,10 @@
   },
   "都": {
    "reading": "ト · ツ · みやこ",
-   "meaning": "capital; all",
+   "meaning": "capital, metropolis; all",
    "sense": [
     "capital",
+    "metropolis",
     "all"
    ]
   },
@@ -5824,9 +5840,10 @@
   },
   "験": {
    "reading": "ケン · ゲン · あかし · しるし",
-   "meaning": "verification; effect",
+   "meaning": "test; verify; effect",
    "sense": [
-    "verification",
+    "testing",
+    "to verify",
     "effect"
    ]
   },
